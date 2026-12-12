@@ -22,7 +22,7 @@
     },
     "cases": {
       "title": "Casos prácticos | Giuseppe Adriano Di Benedetto",
-      "description": "Ocho casos prácticos de atención al cliente, personas y herramientas, en diapositivas interactivas con las cifras de partida y los resultados."
+      "description": "Ocho casos prácticos de herramientas de formación, calidad, personas y operaciones, en diapositivas interactivas con las cifras de partida y los resultados."
     },
     "about": {
       "title": "Sobre mí | Giuseppe Adriano Di Benedetto",
@@ -70,7 +70,7 @@
       },
       {
         "num": "5/5",
-        "label": "de satisfacción con el manager, votada cada mes por todo mi equipo directo. El primer supervisor de EMEA en alcanzarla, con un equipo de 30 personas, el doble de lo habitual"
+        "label": "de satisfacción con el manager, votada cada mes por todo mi equipo directo, en el segundo trimestre de 2022 durante el piloto para aumentar la plantilla de 15 a 30. Uno de los 2 managers seleccionados en España y uno de los 4 en Europa, primero en España en llegar a 5/5 y primero en EMEA en hacerlo con un equipo de 30 asociados"
       },
       {
         "num": "10",
@@ -116,7 +116,7 @@
       },
       {
         "title": "Mejora continua",
-        "text": "Con la IA como compañera de programación construí 3 herramientas que hoy se usan en varios centros, sin equipo de desarrollo."
+        "text": "Con la IA como compañera de programación construí 4 herramientas que hoy están en producción en 10 centros de España, sin equipo de desarrollo."
       },
       {
         "title": "Los retos son oportunidades",
@@ -125,7 +125,7 @@
     ],
     "badges": [
       "Facilitador certificado, liderazgo para mandos intermedios",
-      "Creador de herramientas con IA y automatización: 3 herramientas, varios centros",
+      "Creador de herramientas con IA y automatización: 4 herramientas en producción en 10 centros",
       "3 idiomas: inglés, español, italiano"
     ],
     "badges_label": "Además",
@@ -142,7 +142,7 @@
   },
   "cases_page": {
     "h1": "Casos prácticos",
-    "intro": "Ocho historias de mi trabajo en Amazon, en tres grupos: soporte, personas y herramientas. Cada una es una presentación breve: la situación, el reto con las cifras de partida, lo que hice yo, el resultado y lo que haría diferente.",
+    "intro": "Ocho historias de mi trabajo en Amazon: herramientas, calidad, personas y operaciones. Cada una es una presentación corta: la situación, el reto con las cifras de partida, lo que hice yo, el resultado y lo que haría de otra forma.",
     "tabs_label": "Elige un caso",
     "group_label": "Grupo"
   },
@@ -170,67 +170,125 @@
   },
   "cs": {
     "cs1": {
-      "title": "El vendor que quería irse",
-      "summary": "Su historial de casos mostraba por qué quería irse. Ese mismo día decidió quedarse.",
+      "title": "Un portal nacional de formación, construido sin equipo de desarrollo",
+      "summary": "Construido yo solo con Claude Opus 5.0: la gestión administrativa pasó de 3 a 7 horas a 1 a 2 horas por formador y semana, en 10 centros, con 95 usuarios.",
       "situation": [
-        "Como manager de Selling Partner Support, un vendor de gran volumen se puso en contacto conmigo porque quería irse."
+        "Los formadores y los managers locales de la red de centros logísticos de Amazon en España gestionaban unas 20 tareas recurrentes con procesos y fuentes de datos distintos. La dirección no tenía una visión nacional. Hoy el Hub lo usan 95 usuarios en 10 centros de España."
       ],
       "start": {
-        "num": "Menos del 50%",
-        "label": "de resolución en sus más de 300 casos de los 30 días anteriores"
+        "num": "De 3 a 7 horas",
+        "label": "de gestión administrativa por formador, cada semana"
       },
       "challenge": [
-        "Más de 40 casos abiertos cuando me contactó, y más de 300 casos en los 30 días anteriores.",
-        "Solo unos 10 de esos más de 40 casos abiertos eran incidencias nuevas. Todos los demás eran seguimientos o problemas sin resolver, explicados desde cero cada vez.",
-        "Según la propia estimación del vendor, tenía ventas mensuales de seis cifras bloqueadas."
+        "No había una forma coherente de supervisar la calidad, el rendimiento y las horas de los formadores en todos los centros. La elegibilidad de los instructores se comprobaba a mano, con cuatro paneles, exportaciones CSV y seguimiento manual."
       ],
       "impact": [
-        "Hice un análisis a fondo del historial de casos, que mostró ese bucle de seguimientos.",
-        "Llamé directamente al vendor.",
-        "Le expliqué la opción de soporte premium: un servicio dedicado y de pago, con canales directos y más margen de actuación.",
-        "Preparé el business case: una cuota mensual fija y baja, una fracción mínima de las ventas en riesgo. El objetivo era llevar la resolución de menos del 50% a al menos un 65-70%, reduciendo las pérdidas más o menos a la mitad, sin renunciar al resto de sus ventas en Amazon."
+        "Diseñé y construí yo solo el portal nacional de formación, con Claude Opus 5.0 como compañero de programación, desde la primera idea hasta el despliegue. En el despliegue solo tuve testers.",
+        "De la primera versión a la 3.5.9, con más de 190 actualizaciones incrementales guiadas por el feedback de los formadores. Cruza calidad, productividad y horas de instrucción de los últimos 180 días: 1 incumplimiento es un aviso, 2 o 3 exigen acción, con una duración máxima de 12 semanas.",
+        "Un único punto de acceso: los managers locales ven su centro y la dirección ve todo el país. Un botón Quick link abre un ticket prerrellenado para el equipo de Formación y envía la solicitud en exactamente 2 clics."
       ],
       "highlights": [
         {
-          "num": "El mismo día",
-          "label": "el vendor contrató el soporte premium y se quedó"
+          "num": "95%",
+          "label": "objetivo de cumplimiento de instructores apoyado por el Hub, con excepciones del manager cuando hay un motivo concreto"
         },
         {
-          "num": "Siete cifras",
-          "label": "de facturación anual: un vendor retenido que hoy sigue en soporte premium"
+          "num": "10 centros",
+          "label": "de España lo usan a diario, con 95 usuarios"
         }
       ],
-      "bars": [],
+      "bars": [
+        {
+          "label": "Gestión administrativa por formador y semana",
+          "from_t": "3 a 7 horas",
+          "to_t": "1 a 2 horas",
+          "from": 7,
+          "to": 2,
+          "max": 7,
+          "lower": true
+        },
+        {
+          "label": "Satisfacción de los usuarios (sobre 5)",
+          "from_t": "3,8",
+          "to_t": "4,4",
+          "from": 3.8,
+          "to": 4.4,
+          "max": 5,
+          "lower": false
+        }
+      ],
       "result": [
-        "El vendor pasó a un nivel de soporte dedicado con una tasa de resolución mucho más alta."
+        "La gestión administrativa bajó de 3 a 7 horas a 1 a 2 horas por formador y semana, y la satisfacción de los usuarios subió de 3,8 a 4,4 sobre 5. La dirección tiene ahora la visión nacional en un solo lugar."
       ],
-      "lesson": "El riesgo de que un cliente se vaya aparece en el historial de casos mucho antes que en la facturación.",
-      "different": "No esperaría a que un vendor amenace con irse: varios casos abiertos a la vez ya son una señal. A partir de ahí lo convertí en rutina: cada lunes revisaba los casos del equipo por vendor y por estado (resueltos, reabiertos, enviados a soporte técnico) para detectar patrones a tiempo.",
+      "lesson": "No siempre hace falta un equipo de desarrollo ni un proyecto tecnológico largo. Primero hay que entender el problema operativo y después usar bien la IA.",
+      "different": "Documentaría a medida que construyo: la lógica, las fuentes de datos y los cálculos, en una guía que también sirva para formar a quien venga después.",
       "skills": [
-        "Gestión de escalados",
-        "Análisis de causa raíz",
-        "Redacción de business cases",
-        "Voz del cliente"
+        "JavaScript",
+        "Desarrollo con IA (Claude Opus 5.0)",
+        "Modelado de datos",
+        "Investigación con formadores"
       ],
-      "problem": "Un vendor de gran volumen quería irse tras más de 300 casos en 30 días.",
+      "problem": "Los formadores perdían horas cada semana en gestión y la dirección no tenía visión nacional.",
       "chips": [
         {
+          "from": "3 a 7 h",
+          "to": "1 a 2 h",
+          "label": "de gestión por formador y semana"
+        },
+        {
+          "from": "3,8",
+          "to": "4,4",
+          "label": "satisfacción de los usuarios"
+        },
+        {
           "from": "",
-          "to": "El mismo día",
-          "label": "el vendor contrató el soporte premium y se quedó"
+          "to": "10 centros",
+          "label": "lo usan a diario en España"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "Cómo funciona el portal nacional de formación",
+        "desc": "Las tareas de los formadores y las distintas fuentes de datos entran en un único portal nacional de formación. Los managers locales ven su centro y la dirección ve todo el país.",
+        "rows": [
+          [
+            [
+              "Tareas de formación",
+              "unas 20, recurrentes"
+            ],
+            [
+              "Fuentes de datos",
+              "procesos distintos"
+            ]
+          ],
+          [
+            [
+              "Portal nacional de formación",
+              "un único punto de acceso"
+            ]
+          ],
+          [
+            [
+              "Managers locales",
+              "ven su centro"
+            ],
+            [
+              "Dirección",
+              "ve todo el país"
+            ]
+          ]
+        ]
+      }
     },
     "cs2": {
       "title": "Un piloto global de calidad, con la mirada de primera línea",
-      "summary": "El único manager de primera línea en un equipo líder mundial: las respuestas negativas pasaron de más del 65% a menos del 54% en 8 semanas.",
+      "summary": "El único manager de primera línea en un equipo líder mundial: las respuestas negativas pasaron de más del 65% a menos del 54% en 8 semanas, con un objetivo de menos del 55%.",
       "situation": [
         "Reducir las respuestas negativas de los vendedores se convirtió en la prioridad del negocio.",
         "Se anunció un piloto mundial en una mesa redonda y los supervisores se resistieron, preocupados por la carga de trabajo. Compartí el punto de vista de operaciones con el líder sénior que lo impulsaba y me invitó a unirme al equipo que lo dirigía."
       ],
       "start": {
         "num": "Más del 65%",
-        "label": "de tasa de respuestas negativas, con el objetivo de bajar del 50%"
+        "label": "de tasa de respuestas negativas, con el objetivo de bajar del 55%"
       },
       "challenge": [
         "La precisión del resultado estaba en el 78,92% y la tasa de reapertura en el 14,25%.",
@@ -239,15 +297,15 @@
       ],
       "impact": [
         "Fui el único manager de primera línea en un equipo líder mundial de perfil sénior.",
-        "Diseñé los atributos de evaluación y escribí el código del formulario de auditoría, con el apoyo del equipo de desarrollo en la implementación.",
+        "Diseñé los tres atributos de evaluación, Correct Outcome, Issue Resolution y Communication Proficiency, y escribí el código del formulario de auditoría, con el apoyo del equipo de desarrollo en la implementación.",
         "Con los responsables de calidad definí un mecanismo de auditoría en 3 niveles para marcar la urgencia del coaching, y permití delegar auditorías en expertos en la materia.",
-        "Presenté el piloto en 4 sesiones de formación y seleccioné a 51 supervisores, más otros 51 de un grupo espejo. 2 sesiones abiertas de preguntas por semana cubrían todos los husos horarios.",
+        "Presenté el piloto en 4 sesiones de formación y seleccioné a 52 supervisores, más otros 52 de un grupo espejo, 104 en total. 2 sesiones abiertas de preguntas por semana cubrían todos los husos horarios.",
         "Dirigí el piloto de 6 semanas, con controles semanales de cumplimiento y actualizaciones periódicas."
       ],
       "highlights": [
         {
           "num": "8 semanas",
-          "label": "para bajar la tasa de respuestas negativas por debajo del 54%"
+          "label": "para bajar la tasa de respuestas negativas por debajo del 54%, alcanzando el objetivo de menos del 55%"
         },
         {
           "num": "Mundial",
@@ -314,166 +372,193 @@
       ]
     },
     "cs3": {
-      "title": "Desbloquear a más de 100 titulares de marca sin esperar al arreglo",
-      "summary": "Una asignación de roles que fallaba, demostrada con un usuario de prueba y con datos: tasa de reapertura del 100% al 7,3%, y más de 300 casos resueltos en 5 semanas.",
+      "title": "Un planificador de formación: de más de 10 minutos a menos de 1 por decisión",
+      "summary": "Las hojas de cálculo sustituidas por un planificador de preparación en 8 turnos, con 27 usuarios, hoy el recurso oficial de planificación del centro.",
       "situation": [
-        "En 2022 dirigía el único equipo especializado en soporte de marcas en ese momento.",
-        "Una marca global del sector del entretenimiento y otros titulares de marca de EMEA escalaron el problema: tras completar el e-learning obligatorio, sus representantes seguían sin recibir el rol de marca, así que no podían gestionar listings, campañas, permisos ni imágenes de marca."
+        "En mi centro, la planificación de los formadores y la cobertura de formación cruzada estaban en hojas de cálculo, en 8 turnos. La herramienta cruza el horario de todo el centro, la asistencia, la plantilla activa en tiempo real, la matriz de habilidades, los volúmenes previstos, la productividad histórica y la rotación de formadores."
       ],
       "start": {
-        "num": "0%",
-        "label": "de estos casos resueltos: el 100% se reabría"
+        "num": "Más de 10 minutos",
+        "label": "para cada decisión de coordinación de la formación"
       },
       "challenge": [
-        "La resolución en toda la cola era inferior al 10%.",
-        "El procedimiento no ayudaba y los casos pendientes no paraban de crecer."
+        "No había una vista única de cuántos asociados con formación cruzada tenía cada proceso frente al volumen previsto.",
+        "Instructores y operaciones acordaban cada plan a mano."
       ],
       "impact": [
-        "Repliqué todo el proceso con un usuario de prueba: certificado emitido, pero el rol seguía sin aparecer.",
-        "Descubrí que el paso de asignación del rol nunca se activaba, y que asignarlo a mano requería la aprobación del Program Manager.",
-        "Con los datos de la cola demostré que era un fallo en todo EMEA y lo llevé al Program Manager global y al vendor manager de la marca.",
-        "El arreglo técnico necesitaba unas 6 semanas, así que propuse una vía de tickets dedicada para asignar el rol a mano. Se aceptó.",
-        "Formé a 30 asociados en la nueva vía."
+        "Construí un planificador de preparación que sustituyó a las hojas de cálculo y calcula brechas de productividad y cobertura y necesidades de formación o contratación.",
+        "Muestra los asociados con formación cruzada frente al volumen previsto, por proceso y turno, en una vista de calendario diaria y semanal, con conflictos, presencia en turno y duración de cada formación.",
+        "Operaciones puede pedir formación con un Quick link, o los formadores pueden planificar directamente. Incluye una app de planificación para instructores, un mensaje automático para operaciones y un informe semanal de competencia añadido después de la primera versión."
       ],
       "highlights": [
         {
-          "num": "300+",
-          "label": "casos resueltos en 5 semanas"
-        },
-        {
-          "num": "100+",
-          "label": "titulares de marca desbloqueados"
+          "num": "100%",
+          "label": "de cumplimiento en seguridad y certificación obligatoria"
         }
       ],
       "bars": [
         {
-          "label": "Tasa de reapertura en esta incidencia",
-          "from_t": "100%",
-          "to_t": "7,3%",
-          "from": 100,
-          "to": 7.3,
-          "max": 100,
-          "lower": true
-        },
-        {
-          "label": "Resolución en toda la cola",
-          "from_t": "menos del 10%",
-          "to_t": "en torno al 85%",
+          "label": "Tiempo por decisión de coordinación de la formación",
+          "from_t": "más de 10 minutos",
+          "to_t": "menos de 1 minuto",
           "from": 10,
-          "to": 85,
-          "max": 100,
-          "lower": false
+          "to": 1,
+          "max": 10,
+          "lower": true
         }
       ],
       "result": [
-        "Lo que quedaba eran las incidencias normales de cualquier cola de soporte, y después llegó el arreglo técnico definitivo."
+        "Se convirtió en el recurso oficial de planificación del centro para L&D, area managers y flow leads, en los 8 turnos, con 27 usuarios, y permitió la cobertura total de la formación, excluyendo la cancelada por emergencias operativas."
       ],
-      "lesson": "Corregir la causa raíz, demostrarla con datos, implicar a las personas adecuadas y no dejar a los clientes esperando seis semanas al arreglo definitivo.",
-      "different": "Enseñaría a mis asociados a levantar la mano cuando se acumulan casos parecidos. Un caso es un ticket; diez casos parecidos son un patrón que necesita una mirada de causa raíz.",
+      "lesson": "Una herramienta de planificación se gana su sitio cuando responde, en una sola pantalla, a la pregunta que la gente se hace al empezar el turno.",
+      "different": "Incluiría a los area managers y a los flow leads en la primera versión, no solo a los formadores, para que la herramienta encaje con operaciones desde el primer día.",
       "skills": [
-        "Análisis de causa raíz",
-        "Diseño de procesos",
-        "Gestión de stakeholders",
-        "Gestión de escalados"
+        "JavaScript",
+        "Planificación de plantilla",
+        "Modelado de datos",
+        "Gestión de stakeholders"
       ],
-      "problem": "Los titulares de marca completaban el e-learning obligatorio pero nunca recibían el rol de marca.",
+      "problem": "La planificación de los formadores y la formación cruzada estaban en hojas de cálculo, en 8 turnos.",
       "chips": [
         {
-          "from": "100%",
-          "to": "7,3%",
-          "label": "tasa de reapertura"
-        },
-        {
-          "from": "menos del 10%",
-          "to": "en torno al 85%",
-          "label": "resolución de la cola"
+          "from": "más de 10 min",
+          "to": "menos de 1 min",
+          "label": "por decisión de coordinación de la formación"
         },
         {
           "from": "",
-          "to": "300+",
-          "label": "casos resueltos en 5 semanas"
+          "to": "100%",
+          "label": "de cumplimiento en seguridad y certificación obligatoria"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "Cómo funciona el planificador de formación",
+        "desc": "El horario del centro, la asistencia, la matriz de habilidades y los volúmenes previstos entran en el planificador. Muestra las brechas de cobertura y genera el plan de instructores y el mensaje para operaciones.",
+        "rows": [
+          [
+            [
+              "Asociados con",
+              "formación cruzada"
+            ],
+            [
+              "Volumen",
+              "previsto"
+            ]
+          ],
+          [
+            [
+              "Planificador de formación",
+              "por proceso y turno"
+            ]
+          ],
+          [
+            [
+              "Plan de",
+              "instructores"
+            ],
+            [
+              "Mensaje para",
+              "operaciones, automático"
+            ]
+          ]
+        ]
+      }
     },
     "cs4": {
-      "title": "De un equipo de 30 a 10 promociones en un año",
-      "summary": "Roles de responsabilidad para un equipo remoto de 30 personas: satisfacción laboral de 3,5 a 4,7 y 10 promociones en un año.",
+      "title": "Datos de coaching fiables: de 1 error de cada 4 a menos del 1%",
+      "summary": "Una herramienta de clasificación del coaching en 11 idiomas: los errores pasaron de alrededor del 25% a menos del 1%, hoy en 6 centros con más de 10.000 asociados, con un 83% de adopción en la fase piloto.",
       "situation": [
-        "En 2021 mi equipo creció a 30 personas, en remoto, dentro de un piloto de equipos más grandes."
+        "En mi centro, los coachings se registraban como texto libre. Los managers no podían saber con seguridad qué coaching era de calidad y cuál de rendimiento."
       ],
       "start": {
-        "num": "3,5 / 5",
-        "label": "de satisfacción laboral en el punto más bajo, con la satisfacción con el manager en 4,2"
+        "num": "~25%",
+        "label": "de los coachings en la categoría equivocada, aproximadamente 1 de cada 4"
       },
       "challenge": [
-        "Con 30 personas hay menos tiempo individual, y un riesgo real de que las relaciones se vuelvan impersonales."
+        "Las categorías equivocadas hacían poco fiable cualquier informe de coaching."
       ],
       "impact": [
-        "Di a 16 asociados 8 roles de responsabilidad alineados con sus objetivos profesionales, para que el equipo funcionara por sí solo. Cada rol enviaba un resumen de una página al mes, y los roles se rotaban cada trimestre.",
-        "Me eligieron responsable de las nuevas incorporaciones y del onboarding, y construí la estructura con mi equipo: más de 130 nuevas incorporaciones y más de 100 entrevistas estructuradas.",
-        "El equipo de roles de responsabilidad apoyó a las nuevas incorporaciones durante su adaptación. Mi coordinadora practicó el rol de supervisora como su mentora, con una guía del rol que escribí yo. El rol se convirtió en el estándar nacional del departamento.",
-        "Abrí sesiones semanales de simulación de entrevistas, 2 horas a la semana durante 6 meses. Las 10 personas que luego se promocionaron participaron."
+        "Construí una herramienta de clasificación del coaching, con Claude Opus 5.0 como compañero de programación. Usa un script y un marco con 28 subcategorías, para registrar y clasificar el coaching de forma estándar.",
+        "Hice un piloto en un centro y después la extendí: 5 centros en el piloto, 6 ahora, VLC1, MAD9, SVQ1, MAD4, MAD7 y OVD1, con más de 10.000 asociados y unos 65 formadores. MAD9 y VLC1 son centros pequeños, unos 300 empleados y 5 formadores cada uno.",
+        "La interfaz funciona en 11 idiomas, y cada estado se muestra en color y en texto, para que las personas daltónicas puedan leerlo."
       ],
       "highlights": [
         {
-          "num": "10",
-          "label": "personas del equipo promocionadas en un año"
+          "num": "83%",
+          "label": "de adopción en la fase piloto de 6 semanas, 96% en el centro piloto VLC1, y después adopción completa"
         },
         {
-          "num": "91%",
-          "label": "de superación del periodo de prueba entre las personas que contraté"
+          "num": "10.912",
+          "label": "coachings clasificados en las semanas 31 a 43, con 162 usuarios"
         }
       ],
       "bars": [
         {
-          "label": "Satisfacción laboral",
-          "from_t": "3,5/5",
-          "to_t": "4,7/5",
-          "from": 3.5,
-          "to": 4.7,
-          "max": 5,
-          "lower": false
-        },
-        {
-          "label": "Satisfacción con el manager",
-          "from_t": "4,2/5",
-          "to_t": "5/5",
-          "from": 4.2,
-          "to": 5,
-          "max": 5,
-          "lower": false
+          "label": "Coachings en la categoría equivocada",
+          "from_t": "~25%",
+          "to_t": "menos del 1%",
+          "from": 25,
+          "to": 1,
+          "max": 25,
+          "lower": true
         }
       ],
-      "result": [
-        "Mi coordinadora pasó a su primer puesto de liderazgo, y su equipo de nuevas incorporaciones fue el número 1 en calidad de todo el centro durante un mes entero.",
-        "Onboarding: +8% de precisión y -12% de tiempo de gestión."
-      ],
-      "lesson": "Un equipo grande es a la vez un riesgo y una oportunidad. Cuantas más personas lideras, menos tiempo individual tienes. Por eso la gente tiene que sentirse parte de algo y ver a su manager en los detalles: los seguimientos, el feedback, la propia delegación. Y algo de competitividad sana.",
-      "different": "No haría voluntarios todos los roles de responsabilidad: formar a todos los voluntarios exigió un esfuerzo enorme al principio. Elegiría a una persona por rol, entre quienes querían hacerlo, y la emparejaría con alguien con ganas de aprender.",
+      "result": [],
+      "lesson": "Los datos malos suelen empezar con un formulario difícil. Cuando la opción correcta es la opción fácil, los datos se corrigen en el origen.",
+      "different": "Tendría a alguien trabajando conmigo como respaldo desde el primer día, para que la herramienta nunca dependa de una sola persona.",
       "skills": [
-        "Liderazgo de personas",
-        "Desarrollo del talento",
-        "Entrevistas conductuales",
-        "Diseño de onboarding"
+        "JavaScript",
+        "Desarrollo con IA (Claude Opus 5.0)",
+        "Accesibilidad",
+        "Gestión del cambio"
       ],
-      "problem": "Mi equipo remoto creció a 30 personas y la satisfacción laboral bajó.",
+      "problem": "Aproximadamente 1 de cada 4 coachings acababa en la categoría equivocada.",
       "chips": [
         {
-          "from": "3,5",
-          "to": "4,7",
-          "label": "satisfacción laboral"
-        },
-        {
-          "from": "4,2",
-          "to": "5/5",
-          "label": "satisfacción con el manager"
+          "from": "~25%",
+          "to": "menos del 1%",
+          "label": "errores de clasificación"
         },
         {
           "from": "",
-          "to": "10",
-          "label": "promociones en un año"
+          "to": "83%",
+          "label": "de adopción en la fase piloto, 96% en VLC1"
         }
-      ]
+      ],
+      "diagram": {
+        "title": "Cómo funciona la herramienta de clasificación del coaching",
+        "desc": "Un manager registra un coaching en la herramienta de clasificación, disponible en 11 idiomas y con cada estado en color y en texto. Cada coaching se clasifica como de calidad o de rendimiento, así los informes de coaching son fiables.",
+        "rows": [
+          [
+            [
+              "Coaching",
+              "registrado por un manager"
+            ]
+          ],
+          [
+            [
+              "Herramienta de clasificación",
+              "11 idiomas, color + texto"
+            ]
+          ],
+          [
+            [
+              "Coaching",
+              "de calidad"
+            ],
+            [
+              "Coaching",
+              "de rendimiento"
+            ]
+          ],
+          [
+            [
+              "Informes de coaching",
+              "fiables para los managers"
+            ]
+          ]
+        ]
+      }
     },
     "cs5": {
       "title": "Más de 100 nuevas incorporaciones: seguimiento hasta el día 90, adoptado a nivel global",
@@ -561,303 +646,218 @@
       ]
     },
     "cs6": {
-      "title": "Un portal nacional de formación, construido sin equipo de desarrollo",
-      "summary": "Construido yo solo con Claude Opus 5.0: la gestión administrativa pasó de 3 a 7 horas a 1 a 2 horas por formador y semana, en 10 centros.",
+      "title": "De un equipo de 30 a 10 promociones en un año",
+      "summary": "Roles de responsabilidad para un equipo remoto de 30 personas: satisfacción laboral de 3,5 a 4,7, satisfacción con el manager de 5/5 en el segundo trimestre de 2022 y 10 promociones en 2023.",
       "situation": [
-        "Los formadores y los managers locales de la red de centros logísticos de Amazon en España gestionaban unas 20 tareas recurrentes con procesos y fuentes de datos distintos. La dirección no tenía una visión nacional."
+        "En 2021 mi equipo creció a 30 personas, en remoto, dentro de un piloto de equipos más grandes. En el segundo trimestre de 2022, durante el piloto para aumentar la plantilla de 15 a 30, fui uno de los 2 managers seleccionados en España y uno de los 4 en Europa."
       ],
       "start": {
-        "num": "De 3 a 7 horas",
-        "label": "de gestión administrativa por formador, cada semana"
+        "num": "3,5 / 5",
+        "label": "de satisfacción laboral en el punto más bajo, con la satisfacción con el manager en 4,2"
       },
       "challenge": [
-        "No había una forma coherente de supervisar la calidad, el rendimiento y las horas de los formadores en todos los centros."
+        "Con 30 personas hay menos tiempo individual, y un riesgo real de que las relaciones se vuelvan impersonales."
       ],
       "impact": [
-        "Diseñé y construí yo solo un portal nacional de formación, con Claude Opus 5.0 como compañero de programación, desde la primera idea hasta el despliegue.",
-        "De la primera versión a la 3.5.9, con más de 190 actualizaciones incrementales guiadas por el feedback de los formadores.",
-        "Un único punto de acceso: los managers locales ven su centro y la dirección ve todo el país."
+        "Di a 16 asociados 8 roles de responsabilidad alineados con sus objetivos profesionales, para que el equipo funcionara por sí solo. Cada rol enviaba un resumen de una página al mes, y los roles se rotaban cada trimestre.",
+        "Me eligieron responsable de las nuevas incorporaciones y del onboarding, y construí la estructura con mi equipo: más de 130 nuevas incorporaciones y más de 100 entrevistas estructuradas.",
+        "El equipo de roles de responsabilidad apoyó a las nuevas incorporaciones durante su adaptación. Mi coordinadora practicó el rol de supervisora como su mentora, con una guía del rol que escribí yo. El rol se convirtió en el estándar nacional del departamento.",
+        "Abrí sesiones semanales de simulación de entrevistas, 2 horas a la semana durante 6 meses. Las 10 personas que luego se promocionaron participaron."
       ],
       "highlights": [
         {
-          "num": "100%",
-          "label": "de los instructores del país cumpliendo sus objetivos de rendimiento, calidad y horas"
+          "num": "10",
+          "label": "personas del equipo promocionadas en 2023, 9 a L4 y 1 a L3"
         },
         {
-          "num": "10 centros",
-          "label": "de España lo usan a diario"
+          "num": "5/5",
+          "label": "de satisfacción con el manager en el segundo trimestre de 2022, primero en España en alcanzarla y primero en EMEA en hacerlo con un equipo de 30 asociados"
         }
       ],
       "bars": [
         {
-          "label": "Gestión administrativa por formador y semana",
-          "from_t": "3 a 7 horas",
-          "to_t": "1 a 2 horas",
-          "from": 7,
-          "to": 2,
-          "max": 7,
-          "lower": true
+          "label": "Satisfacción laboral",
+          "from_t": "3,5/5",
+          "to_t": "4,7/5",
+          "from": 3.5,
+          "to": 4.7,
+          "max": 5,
+          "lower": false
         },
         {
-          "label": "Satisfacción de los usuarios (sobre 5)",
-          "from_t": "3,8",
-          "to_t": "4,4",
-          "from": 3.8,
-          "to": 4.4,
+          "label": "Satisfacción con el manager",
+          "from_t": "4,2/5",
+          "to_t": "5/5",
+          "from": 4.2,
+          "to": 5,
           "max": 5,
           "lower": false
         }
       ],
       "result": [
-        "La dirección tiene ahora la visión nacional en un solo lugar."
+        "La satisfacción con el manager subió de 4,2 a 5/5. Fui el primero en España en llegar a 5/5 y el primero en EMEA en hacerlo con un equipo de 30 asociados. Mi coordinadora pasó a su primer puesto de liderazgo, y su equipo de nuevas incorporaciones fue el número 1 en calidad de todo el centro durante un mes entero.",
+        "Onboarding: +8% de precisión y -12% de tiempo de gestión. 91% de superación del periodo de prueba entre las personas que contraté."
       ],
-      "lesson": "No siempre hace falta un equipo de desarrollo ni un proyecto tecnológico largo. Primero hay que entender el problema operativo y después usar bien la IA.",
-      "different": "Documentaría a medida que construyo: la lógica, las fuentes de datos y los cálculos, en una guía que también sirva para formar a quien venga después.",
+      "lesson": "Un equipo grande es a la vez un riesgo y una oportunidad. Cuantas más personas lideras, menos tiempo individual tienes. Por eso la gente tiene que sentirse parte de algo y ver a su manager en los detalles: los seguimientos, el feedback, la propia delegación. Y algo de competitividad sana.",
+      "different": "No haría voluntarios todos los roles de responsabilidad: formar a todos los voluntarios exigió un esfuerzo enorme al principio. Elegiría a una persona por rol, entre quienes querían hacerlo, y la emparejaría con alguien con ganas de aprender.",
       "skills": [
-        "JavaScript",
-        "Desarrollo con IA (Claude Opus 5.0)",
-        "Modelado de datos",
-        "Investigación con formadores"
+        "Liderazgo de personas",
+        "Desarrollo del talento",
+        "Entrevistas conductuales",
+        "Diseño de onboarding"
       ],
-      "problem": "Los formadores perdían horas cada semana en gestión y la dirección no tenía visión nacional.",
+      "problem": "Mi equipo remoto creció a 30 personas y la satisfacción laboral bajó.",
       "chips": [
         {
-          "from": "3 a 7 h",
-          "to": "1 a 2 h",
-          "label": "de gestión por formador y semana"
+          "from": "3,5",
+          "to": "4,7",
+          "label": "satisfacción laboral"
         },
         {
-          "from": "3,8",
-          "to": "4,4",
-          "label": "satisfacción de los usuarios"
+          "from": "4,2",
+          "to": "5/5",
+          "label": "satisfacción con el manager"
         },
         {
           "from": "",
-          "to": "10 centros",
-          "label": "lo usan a diario en España"
+          "to": "10",
+          "label": "promociones en 2023"
         }
-      ],
-      "diagram": {
-        "title": "Cómo funciona el portal nacional de formación",
-        "desc": "Las tareas de los formadores y las distintas fuentes de datos entran en un único portal nacional de formación. Los managers locales ven su centro y la dirección ve todo el país.",
-        "rows": [
-          [
-            [
-              "Tareas de formación",
-              "unas 20, recurrentes"
-            ],
-            [
-              "Fuentes de datos",
-              "procesos distintos"
-            ]
-          ],
-          [
-            [
-              "Portal nacional de formación",
-              "un único punto de acceso"
-            ]
-          ],
-          [
-            [
-              "Managers locales",
-              "ven su centro"
-            ],
-            [
-              "Dirección",
-              "ve todo el país"
-            ]
-          ]
-        ]
-      }
+      ]
     },
     "cs7": {
-      "title": "Datos de coaching fiables: de 1 error de cada 4 a menos del 1%",
-      "summary": "Una herramienta de clasificación del coaching en 11 idiomas: los errores pasaron de alrededor del 25% a menos del 1%, hoy en 6 centros, con un 83% de adopción en los 5 primeros.",
+      "title": "Desbloquear a más de 100 titulares de marca sin esperar al arreglo",
+      "summary": "Una asignación de roles que fallaba, demostrada con un usuario de prueba y con datos: tasa de reapertura del 100% al 7,3%, y más de 300 casos resueltos en 5 semanas.",
       "situation": [
-        "En mi centro, los coachings se registraban como texto libre. Los managers no podían saber con seguridad qué coaching era de calidad y cuál de rendimiento."
+        "En 2022 dirigía el único equipo especializado en soporte de marcas en ese momento.",
+        "Una marca global del sector del entretenimiento y otros titulares de marca de EMEA escalaron el problema: tras completar el e-learning obligatorio, sus representantes seguían sin recibir el rol de marca, así que no podían gestionar listings, campañas, permisos ni imágenes de marca."
       ],
       "start": {
-        "num": "~25%",
-        "label": "de los coachings en la categoría equivocada, aproximadamente 1 de cada 4"
+        "num": "0%",
+        "label": "de estos casos resueltos: el 100% se reabría"
       },
       "challenge": [
-        "Las categorías equivocadas hacían poco fiable cualquier informe de coaching."
+        "La resolución en toda la cola era inferior al 10%. Solo 8 asociados estaban plenamente formados en Brand y a 22 les faltaba esa especialidad.",
+        "El procedimiento no ayudaba y los casos pendientes no paraban de crecer."
       ],
       "impact": [
-        "Construí una herramienta de clasificación del coaching, con Claude Opus 5.0 como compañero de programación.",
-        "Hice un piloto en un centro y después la extendí a 6 centros de España.",
-        "La interfaz funciona en 11 idiomas, y cada estado se muestra en color y en texto, para que las personas daltónicas puedan leerlo."
+        "Repliqué todo el proceso con un usuario de prueba: certificado emitido, pero el rol seguía sin aparecer.",
+        "Descubrí que el paso de asignación del rol nunca se activaba, y que asignarlo a mano requería la aprobación del Program Manager.",
+        "Con los datos de la cola demostré que era un fallo en todo EMEA y lo llevé al Program Manager global y al vendor manager de la marca.",
+        "El arreglo técnico necesitaba unas 6 semanas, así que propuse una vía de tickets dedicada para asignar el rol a mano. Se aceptó.",
+        "Creé una Wiki de procesos de Brand, impartí 4 sesiones de formación y formé a 22 asociados más en la nueva vía, de modo que 30 en total, 8 ya formados más 22, podían gestionar la asignación del rol Brand Rep."
       ],
       "highlights": [
         {
-          "num": "83%",
-          "label": "de adopción en los 5 primeros centros, 96% en el centro piloto"
+          "num": "300+",
+          "label": "casos resueltos en 5 semanas"
         },
         {
-          "num": "Más de 10.000",
-          "label": "coachings clasificados en 13 semanas"
+          "num": "100+",
+          "label": "titulares de marca desbloqueados"
         }
       ],
       "bars": [
         {
-          "label": "Coachings en la categoría equivocada",
-          "from_t": "~25%",
-          "to_t": "menos del 1%",
-          "from": 25,
-          "to": 1,
-          "max": 25,
+          "label": "Tasa de reapertura en esta incidencia",
+          "from_t": "100%",
+          "to_t": "7,3%",
+          "from": 100,
+          "to": 7.3,
+          "max": 100,
           "lower": true
-        }
-      ],
-      "result": [],
-      "lesson": "Los datos malos suelen empezar con un formulario difícil. Cuando la opción correcta es la opción fácil, los datos se corrigen en el origen.",
-      "different": "Tendría a alguien trabajando conmigo como respaldo desde el primer día, para que la herramienta nunca dependa de una sola persona.",
-      "skills": [
-        "JavaScript",
-        "Desarrollo con IA (Claude Opus 5.0)",
-        "Accesibilidad",
-        "Gestión del cambio"
-      ],
-      "problem": "Aproximadamente 1 de cada 4 coachings acababa en la categoría equivocada.",
-      "chips": [
-        {
-          "from": "~25%",
-          "to": "menos del 1%",
-          "label": "errores de clasificación"
         },
         {
-          "from": "",
-          "to": "83%",
-          "label": "de adopción en los 5 primeros centros"
-        }
-      ],
-      "diagram": {
-        "title": "Cómo funciona la herramienta de clasificación del coaching",
-        "desc": "Un manager registra un coaching en la herramienta de clasificación, disponible en 11 idiomas y con cada estado en color y en texto. Cada coaching se clasifica como de calidad o de rendimiento, así los informes de coaching son fiables.",
-        "rows": [
-          [
-            [
-              "Coaching",
-              "registrado por un manager"
-            ]
-          ],
-          [
-            [
-              "Herramienta de clasificación",
-              "11 idiomas, color + texto"
-            ]
-          ],
-          [
-            [
-              "Coaching",
-              "de calidad"
-            ],
-            [
-              "Coaching",
-              "de rendimiento"
-            ]
-          ],
-          [
-            [
-              "Informes de coaching",
-              "fiables para los managers"
-            ]
-          ]
-        ]
-      }
-    },
-    "cs8": {
-      "title": "Un planificador de formación: de más de 10 minutos a menos de 1 por decisión",
-      "summary": "Las hojas de cálculo sustituidas por un solo planificador en 8 turnos, hoy el recurso oficial de planificación del centro.",
-      "situation": [
-        "En mi centro, la planificación de los formadores y la cobertura de formación cruzada estaban en hojas de cálculo, en 8 turnos."
-      ],
-      "start": {
-        "num": "Más de 10 minutos",
-        "label": "para cada decisión de coordinación de la formación"
-      },
-      "challenge": [
-        "No había una vista única de cuántos asociados con formación cruzada tenía cada proceso frente al volumen previsto.",
-        "Instructores y operaciones acordaban cada plan a mano."
-      ],
-      "impact": [
-        "Construí un planificador de formación que sustituyó a las hojas de cálculo.",
-        "Muestra los asociados con formación cruzada frente al volumen previsto, por proceso y turno.",
-        "Incluye una app de planificación para instructores que redacta automáticamente el mensaje para operaciones."
-      ],
-      "highlights": [
-        {
-          "num": "100%",
-          "label": "del volumen previsto cubierto con asociados con formación cruzada, visible en un solo lugar"
-        }
-      ],
-      "bars": [
-        {
-          "label": "Tiempo por decisión de coordinación de la formación",
-          "from_t": "más de 10 minutos",
-          "to_t": "menos de 1 minuto",
+          "label": "Resolución en toda la cola",
+          "from_t": "menos del 10%",
+          "to_t": "en torno al 85%",
           "from": 10,
-          "to": 1,
-          "max": 10,
-          "lower": true
+          "to": 85,
+          "max": 100,
+          "lower": false
         }
       ],
       "result": [
-        "Se convirtió en el recurso oficial de planificación del centro para L&D, area managers y flow leads, en los 8 turnos."
+        "Las transferencias evitables de IIDP a Brand bajaron un 22% en 8 semanas tras la Wiki, la capacidad de gestión de Brand subió un 275% y el arreglo técnico definitivo llegó a finales de 2022."
       ],
-      "lesson": "Una herramienta de planificación se gana su sitio cuando responde, en una sola pantalla, a la pregunta que la gente se hace al empezar el turno.",
-      "different": "Incluiría a los area managers y a los flow leads en la primera versión, no solo a los formadores, para que la herramienta encaje con operaciones desde el primer día.",
+      "lesson": "Corregir la causa raíz, demostrarla con datos, implicar a las personas adecuadas y no dejar a los clientes esperando seis semanas al arreglo definitivo.",
+      "different": "Enseñaría a mis asociados a levantar la mano cuando se acumulan casos parecidos. Un caso es un ticket; diez casos parecidos son un patrón que necesita una mirada de causa raíz.",
       "skills": [
-        "JavaScript",
-        "Planificación de plantilla",
-        "Modelado de datos",
-        "Gestión de stakeholders"
+        "Análisis de causa raíz",
+        "Diseño de procesos",
+        "Gestión de stakeholders",
+        "Gestión de escalados"
       ],
-      "problem": "La planificación de los formadores y la formación cruzada estaban en hojas de cálculo, en 8 turnos.",
+      "problem": "Los titulares de marca completaban el e-learning obligatorio pero nunca recibían el rol de marca.",
       "chips": [
         {
-          "from": "más de 10 min",
-          "to": "menos de 1 min",
-          "label": "por decisión de coordinación de la formación"
+          "from": "100%",
+          "to": "7,3%",
+          "label": "tasa de reapertura"
+        },
+        {
+          "from": "menos del 10%",
+          "to": "en torno al 85%",
+          "label": "resolución de la cola"
         },
         {
           "from": "",
-          "to": "100%",
-          "label": "del volumen previsto cubierto, en un solo lugar"
+          "to": "300+",
+          "label": "casos resueltos en 5 semanas"
+        }
+      ]
+    },
+    "cs8": {
+      "title": "Peak XT Bridge: un plan solo de refrescos en lugar de 51 nuevas formaciones cruzadas",
+      "summary": "Análisis automatizado de la brecha de capacidad XT para el peak, para que Operaciones pudiera elegir refrescos en lugar de formar a 51 nuevos asociados con formación cruzada.",
+      "situation": [
+        "La planificación del peak necesitaba una respuesta clara sobre la capacidad de formación cruzada, en inbound y outbound, por proceso y por persona. El Operations Manager tenía que decidir cómo cubrir la brecha: formar a nuevos asociados o refrescar a los ya formados."
+      ],
+      "start": {
+        "num": "30 turnos",
+        "label": "de capacidad de formación cruzada del peak por analizar, inbound y outbound"
+      },
+      "challenge": [
+        "El análisis de la brecha estaba repartido en 4 fuentes de datos de la herramienta XT, a nivel IB/OB, proceso y login.",
+        "Sin una vista única era difícil ver la brecha real en plantilla y turnos.",
+        "Era difícil elegir entre formación nueva y refrescos."
+      ],
+      "impact": [
+        "Construí Peak XT Bridge para automatizar el análisis de la brecha de capacidad XT del peak con las 4 fuentes de datos, a nivel IB/OB, proceso y login.",
+        "Ejecuté el análisis para OB 59 HC e IB 121,8 HC, en 30 turnos.",
+        "Compartí el análisis con el Operations Manager, para que la decisión se basara en los mismos datos de brecha.",
+        "El Operations Manager eligió un plan solo de refrescos."
+      ],
+      "highlights": [
+        {
+          "num": "51",
+          "label": "nuevas formaciones cruzadas evitadas con un plan solo de refrescos"
+        },
+        {
+          "num": "Unas 1.000",
+          "label": "horas de formación evitadas"
         }
       ],
-      "diagram": {
-        "title": "Cómo funciona el planificador de formación",
-        "desc": "Los asociados con formación cruzada y el volumen previsto entran en el planificador de formación, por proceso y turno. Genera el plan de los instructores y redacta automáticamente el mensaje para operaciones.",
-        "rows": [
-          [
-            [
-              "Asociados con",
-              "formación cruzada"
-            ],
-            [
-              "Volumen",
-              "previsto"
-            ]
-          ],
-          [
-            [
-              "Planificador de formación",
-              "por proceso y turno"
-            ]
-          ],
-          [
-            [
-              "Plan de",
-              "instructores"
-            ],
-            [
-              "Mensaje para",
-              "operaciones, automático"
-            ]
-          ]
-        ]
-      }
+      "bars": [],
+      "result": [
+        "En lugar de 51 nuevos XT, el plan usó solo refrescos y evitó unas 1.000 horas de formación."
+      ],
+      "lesson": "Una decisión de capacidad es más fácil cuando la brecha se muestra a nivel de login, no solo como total del centro. Así se puede actuar sobre los turnos y procesos exactos que necesitan cobertura.",
+      "different": "Ejecutaría el análisis de brecha antes en el ciclo de planificación del peak, para que la opción de solo refrescos esté sobre la mesa antes de cerrar el plan de formación.",
+      "skills": [
+        "Planificación de capacidad",
+        "Análisis de datos",
+        "Preparación de la plantilla",
+        "Gestión de stakeholders"
+      ],
+      "problem": "La capacidad de formación cruzada del peak estaba repartida en 4 fuentes de datos, por proceso, turno y persona.",
+      "chips": [
+        {
+          "from": "",
+          "to": "51",
+          "label": "nuevas formaciones cruzadas evitadas"
+        }
+      ]
     }
   },
   "about": {
@@ -867,7 +867,7 @@
       "Empecé en Italia. Estudié Economía en la Universidad de Catania, trabajé en asesoría financiera y ventas B2B de 2012 a 2015, y escribí como colaborador freelance de noticias locales para el diario La Sicilia (2012-2013).",
       "De 2015 a 2019 fui tripulante de cabina de Ryanair en Barcelona: más de 800 vuelos internacionales en un puesto crítico para la seguridad.",
       "Entré en Amazon en 2019 como Vendor Support Associate en Barcelona. De 2020 a 2026 fui Manager en Selling Partner Support, el soporte B2B para vendedores de EMEA, al frente de equipos de 15 a 45 personas, totalmente en remoto desde abril de 2021, en 4 husos horarios.",
-      "Desde enero de 2026 soy Learning Manager I en el centro logístico VLC1 de Castellón. Dirijo a 5 formadores para más de 500 asociados, y las herramientas de L&D que construí las usan varios centros logísticos de España.",
+      "Desde enero de 2026 soy Learning Manager I en el centro logístico VLC1 de Castellón. Dirijo a 5 formadores para más de 500 asociados, y las 4 herramientas de L&D que construí están en producción en 10 centros logísticos de España.",
       "Vivo en Castellón de la Plana, España. Estoy abierto a trabajar en remoto (UE/EMEA) y a mudarme a Galicia."
     ],
     "languages_title": "Idiomas",
@@ -878,8 +878,8 @@
     ],
     "education_title": "Formación",
     "education": [
-      "Economía, Universidad de Catania, Italia",
-      "Cursando: Técnico Superior en Administración y Finanzas, Ilerna (2024-2026)"
+      "Economía, Universidad de Catania, Italia (2012-2015, no completado)",
+      "Técnico Superior en Administración y Finanzas, Ilerna, completado"
     ],
     "writing_title": "Escritura",
     "writing_html": [
@@ -930,14 +930,14 @@
     "h_certs": "Desarrollo de liderazgo",
     "h_writing": "Escritura y publicaciones",
     "h_languages": "Idiomas",
-    "summary": "Manager de operaciones y personas con más de 7 años en Amazon. Dirigí equipos de soporte B2B de 15 a 45 personas para vendedores de EMEA y ahora, como Learning Manager, dirijo un equipo de 5 formadores para más de 500 asociados. Construí 3 herramientas internas que hoy se usan en varios centros logísticos de España. Español e italiano nativos, inglés profesional completo (C1).",
+    "summary": "Manager de operaciones y personas con más de 7 años en Amazon. Dirigí equipos de soporte B2B de 15 a 45 personas para vendedores de EMEA y ahora, como Learning Manager I desde enero de 2026, dirijo un equipo de 5 formadores para más de 500 asociados en VLC1. Construí 4 herramientas internas que hoy están en producción en 10 centros logísticos de España. Español e italiano nativos, inglés profesional completo (C1).",
     "selected": [
-      "Retuve a un vendor con una facturación anual de siete cifras que quería irse: un análisis a fondo mostró que solo unos 10 de sus más de 40 casos abiertos eran problemas nuevos (menos del 50% de resolución en más de 300 casos en 30 días). Preparé el business case del soporte premium, una cuota mensual fija y baja frente a ventas mensuales bloqueadas de seis cifras; el vendor lo contrató ese mismo día y sigue siendo cliente del soporte premium.",
+      "Construí yo solo el Trainer Hub, hoy usado por 95 usuarios en 10 centros de España, en apoyo de un objetivo del 95% de cumplimiento de instructores. La gestión administrativa bajó de 3 a 7 horas a 1 a 2 horas por formador y semana, y la satisfacción de los usuarios subió de 3,8 a 4,4 sobre 5.",
       "Di la vuelta al scorecard de L&D del centro tras una fuerte caída en un mes: de vuelta al top 10 europeo en un mes, y número 1 de Europa en calidad de la formación durante seis meses seguidos.",
-      "Único manager de primera línea en el equipo líder mundial de perfil sénior de un piloto global de calidad: diseñé los atributos de evaluación y escribí el código del formulario de auditoría, definí un mecanismo de auditoría en 3 niveles con los responsables de calidad presenté el piloto en 4 sesiones de formación y seleccioné a 51 supervisores (más 51 de un grupo espejo); respuestas negativas de más del 65% a menos del 54% en 8 semanas, precisión del resultado del 78,92% al 86,92%.",
-      "Extendí una herramienta de clasificación del coaching de un piloto en un centro a 6 centros en España: más de 10.000 sesiones de coaching clasificadas en 13 semanas con un 83% de adopción en los 5 primeros (96% en el centro piloto), reduciendo el error de clasificación de ~25% a menos del 1%.",
+      "Único manager de primera línea en el equipo líder mundial de perfil sénior de un piloto global de calidad: diseñé los atributos Correct Outcome, Issue Resolution y Communication Proficiency y escribí el código del formulario de auditoría, definí un mecanismo de auditoría en 3 niveles con los responsables de calidad, presenté el piloto en 4 sesiones de formación y seleccioné a 52 supervisores más 52 de un grupo espejo, 104 en total; respuestas negativas de más del 65% a menos del 54% en 8 semanas, con un objetivo de menos del 55%, precisión del resultado del 78,92% al 86,92%.",
+      "Extendí una herramienta de clasificación del coaching de un piloto en un centro a 6 centros en España, con más de 10.000 asociados y unos 65 formadores: 10.912 coachings clasificados en las semanas 31 a 43, 83% de adopción en la fase piloto y 96% en VLC1, reduciendo el error de clasificación de alrededor del 25% a menos del 1%.",
       "Dirigí un programa Kaizen con 17 supervisores (~400 asociados): 96 de 113 asociados con desviaciones en contactos en directo perdidos volvieron al objetivo (85%).",
-      "Automaticé el análisis de brechas de capacidad para el peak con 4 fuentes de datos (a nivel de proceso, turno y persona, 30 turnos), que dio al responsable de operaciones los datos para decidir el plan de formación del peak."
+      "Construí Peak XT Bridge, un análisis automatizado de la brecha de capacidad del peak con 4 fuentes de datos a nivel IB/OB, proceso y login, OB 59 HC e IB 121,8 HC en 30 turnos, que permitió un plan solo de refrescos en lugar de 51 nuevas formaciones cruzadas y unas 1.000 horas de formación."
     ],
     "experience": [
       {
@@ -947,7 +947,7 @@
         "dates": "ene 2026 - actualidad",
         "scope": "Manager de 5 formadores | más de 500 asociados | herramientas de L&D usadas por varios centros logísticos de España",
         "bullets": [
-          "Detecté una carencia de automatización en L&D y construí 3 herramientas internas, mantenidas de principio a fin y en uso en varios centros de España: un portal nacional de formación, una herramienta de clasificación del coaching y un planificador de formación.",
+          "Detecté una carencia de automatización en L&D y construí 4 herramientas internas, mantenidas de principio a fin y en producción en 10 centros de España: el Trainer Hub, la matriz de coaching GCA, el planificador de preparación y el flash de competencia.",
           "Sustituí la planificación de formadores en hojas de cálculo por el planificador de formación, hoy el recurso oficial de planificación del centro para L&D, area managers y flow leads.",
           "Hice el primer estudio de impacto del coaching del centro (diferencias en diferencias frente a un grupo de control emparejado, 12 semanas): +3,8 pp en rendimiento (+5,6 pp para nuevas incorporaciones y asociados con formación cruzada); informé abiertamente de que la calidad no mostró un efecto medible, tras volver a extraer los datos (de 32 a 139 casos evaluables).",
           "Subí la satisfacción laboral de los formadores del 60% al 83% en 3 meses y la mantuve.",
@@ -972,10 +972,10 @@
           "Supervisé a todas las nuevas incorporaciones de 2023-2024 (más de 100) y rediseñé con los formadores la presentación global de seguimiento (de 45 a 90 días, referencias por centro): usada para el 100% de las promociones de nuevas incorporaciones del mundo; precisión en auditorías de calidad del 83,5% al 89%.",
           "Introduje reuniones semanales de calibración que llevaron las puntuaciones de auditoría al objetivo (96,14%, 98,52%, 100%); el formato se adoptó en todo el centro (20 reuniones en un trimestre).",
           "Rediseñé las peticiones de análisis a fondo con un SLA de 3 niveles: casos analizados por semana de 10 a 75 (+650%), y después más de 200; más de 1.500 casos revisados en 4 marketplaces.",
-          "Bajé la tasa de reapertura en un tipo de caso del 100% al 7,3% demostrando un fallo de permisos con datos de casos y acordando una solución alternativa con el responsable del proceso; 30 asociados formados.",
+          "Bajé la tasa de reapertura en los casos Brand Rep del 100% al 7,3% demostrando un fallo de permisos con datos de casos, acordando una solución alternativa, creando una Wiki y formando a 22 asociados más, de modo que 30 en total podían gestionar la asignación Brand Rep.",
           "Reduje un 90% los contactos en directo en una cola especializada (de unos 50 a 5 por semana) negociando un margen con planificación de capacidad; 24 de 30 asociados alcanzaron el 100% de precisión en auditoría.",
           "Creé una biblioteca de respuestas en 5 idiomas (EN, IT, ES, DE, FR) que llevó la puntuación de calidad en empatía del 87% al objetivo en un trimestre (+12%).",
-          "Codiseñé e impartí un programa de liderazgo para futuros líderes (2022): 4 ediciones de 30 personas, 120 participantes, 4,7/5 de satisfacción."
+          "Codiseñé e impartí un programa de liderazgo para futuros líderes (2022): 4 ediciones de 20 personas, 80 participantes, 4,7/5 de satisfacción."
         ]
       },
       {
@@ -1017,8 +1017,8 @@
       }
     ],
     "education": [
-      "Técnico Superior en Administración y Finanzas | Ilerna | 2024 - 2026 (en curso)",
-      "Economía | Universidad de Catania, Italia"
+      "Técnico Superior en Administración y Finanzas | Ilerna | completado",
+      "Economía | Universidad de Catania, Italia | 2012-2015, no completado"
     ],
     "certs": "Programas de liderazgo de Amazon | Entrevistador conductual certificado | Facilitador certificado, formación en liderazgo para mandos intermedios",
     "writing": "Autor del poemario \"La poesia sull'albero\" (Pagine, 2016) | Poemas en las antologías \"I nuovi autori 2015\" (Demito Editore, 2015) y \"Tracce\" (Pagine, 2015)",
