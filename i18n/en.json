@@ -866,7 +866,7 @@
     "story": [
       "I started in Italy. I studied Economics at the University of Catania, I worked in financial consulting and B2B sales from 2012 to 2015, and I wrote as a freelance local news contributor for the daily newspaper La Sicilia (2012-2013).",
       "From 2015 to 2019 I was a flight attendant with Ryanair in Barcelona: 800+ international flights in a safety-critical role.",
-      "I joined Amazon in 2019 as a Vendor Support Associate in Barcelona. From 2020 to 2026 I was a Manager in Selling Partner Support, the B2B support for EMEA selling partners, leading teams of 15-45 people, fully remote from April 2021, across 4 time zones.",
+      "I joined Amazon in 2019 as a Seller Support Associate in Barcelona. From 2020 to 2026 I was a Manager in Selling Partner Support, the B2B support for EMEA selling partners, leading teams of 15-45 people, fully remote from April 2021, across 4 time zones.",
       "Since January 2026 I have been Learning Manager I at the VLC1 Fulfillment Center in Castellón. I lead 5 trainers for 500+ associates, and the 4 L&D tools I built are in production across 10 Spanish fulfillment centers.",
       "I live in Castellón de la Plana, Spain. I'm open to remote work (EU/EMEA) and to relocating to Galicia."
     ],
@@ -917,7 +917,7 @@
   },
   "cv": {
     "h1": "CV",
-    "intro": "The public version of my CV. The PDF has the same content.",
+    "intro": "Public CV. The PDF has the same content.",
     "download": "Download PDF",
     "pdf": "cv/Giuseppe_Adriano_Di_Benedetto_CV_EN.pdf",
     "headline": "People, Operations & Project Manager | Customer Support, Learning & Development",
@@ -930,28 +930,28 @@
     "h_certs": "Leadership development",
     "h_writing": "Writing & publications",
     "h_languages": "Languages",
-    "summary": "Operations and people manager with 7+ years at Amazon. I led B2B support teams of 15-45 people for EMEA selling partners and now, as Learning Manager I since January 2026, lead a team of 5 trainers for 500+ associates at VLC1. I built 4 internal tools now in production across 10 Spanish fulfillment centers. Native Spanish and Italian, full professional English (C1).",
+    "summary": "Operations and people manager with 7+ years at Amazon. Leadership of B2B support teams of 15-45 people for EMEA selling partners; Learning Manager I since January 2026, leading a team of 5 trainers for 500+ associates in Castellón de la Plana. Design and rollout of 4 internal tools now in production across 10 Spanish fulfillment centers. Native Spanish and Italian, full professional English (C1).",
     "selected": [
-      "Built the Trainer Hub alone, now used by 95 users across 10 sites in Spain, supporting a 95% instructor compliance target. Admin time per trainer fell from 3 to 7 hours to 1 to 2 hours a week, and user satisfaction rose from 3.8 to 4.4 out of 5.",
+      "Designed and rolled out an instructor compliance platform, now used by 95 users across 10 sites in Spain, supporting a 95% instructor compliance target. Admin time per trainer fell from 3 to 7 hours to 1 to 2 hours a week, and user satisfaction rose from 3.8 to 4.4 out of 5.",
       "Turned the site's L&D scorecard around after a sharp one-month drop: back into the European top 10 within one month, and #1 in Europe for training quality for six consecutive months.",
       "Only first-line manager in the senior worldwide lead team of a global quality pilot: designed the Correct Outcome, Issue Resolution and Communication Proficiency attributes and wrote the audit form code, defined a 3-tier audit mechanism with quality managers, introduced the pilot in 4 training sessions and selected 52 supervisors plus 52 in a mirror group, 104 in total; negative response rate from above 65% to under 54% in 8 weeks, against a target of under 55%, outcome accuracy from 78.92% to 86.92%.",
       "Scaled a coaching classification tool from a one-site pilot to 6 sites in Spain, covering over 10,000 associates and about 65 trainers: 10,912 coachings classified in weeks 31 to 43, 83% adoption in the pilot phase and 96% at VLC1, cutting classification errors from about 25% to under 1%.",
       "Led a Kaizen program across 17 supervisors (~400 associates): 96 of 113 outlier associates on missed live contacts back on target (85%).",
-      "Built Peak XT Bridge, an automated Peak capacity gap analysis across 4 datasets at IB/OB, process and login level, OB 59 HC and IB 121.8 HC across 30 shifts, enabling a refresher-only plan instead of 51 new cross-trainings and about 1,000 training hours."
+      "Designed an automated peak-season capacity gap analysis across 4 datasets at IB/OB, process and login level, OB 59 HC and IB 121.8 HC across 30 shifts, enabling a refresher-only plan instead of 51 new cross-trainings and about 1,000 training hours."
     ],
     "experience": [
       {
         "title": "Learning Manager I",
-        "org": "Amazon, VLC1 Fulfillment Center",
+        "org": "Amazon Fulfillment Center",
         "place": "Castellón, Spain",
         "dates": "Jan 2026 - Present",
         "scope": "Manager of 5 trainers | 500+ associates | L&D tools used by multiple Spanish fulfillment centers",
         "bullets": [
-          "Identified an automation gap in L&D and built 4 internal tools, maintained end to end and in production across 10 sites in Spain: the Trainer Hub, the GCA coaching matrix, the readiness planner and the proficiency flash.",
+          "Identified an automation gap in L&D and built 4 internal tools, maintained end to end and in production across 10 sites in Spain: an instructor compliance platform, a coaching quality framework, a workforce readiness planner and a proficiency report.",
           "Replaced spreadsheet-based trainer planning with the training readiness planner, now the site's official planning resource for L&D, area managers and flow leads.",
           "Ran the site's first coaching impact study (difference-in-differences against a matched control group, 12 weeks): +3.8pp performance (+5.6pp for new hires and cross-trained associates); reported openly that quality showed no measurable effect, after re-extracting the data (32 to 139 evaluable cases).",
           "Raised trainer job satisfaction from 60% to 83% in 3 months and sustained it.",
-          "Own safety and compliance training (certifications, permissions, refreshers) with the Safety and Quality teams: 99.9% compliance against a 95% target over 5 months.",
+          "Responsibility for safety and compliance training (certifications, permissions, refreshers) with the Safety and Quality teams: 99.9% compliance against a 95% target over 5 months.",
           "Built an instructor planning app that cut each training coordination decision from 10+ minutes to under 1 minute across 8 shifts, with an auto-written message for operations.",
           "Automated recurring reporting: weekly proficiency flash, weekly peak training tracker, weekly coaching escalation report, daily trainer reminders and monthly overtime reconciliation."
         ]
@@ -975,11 +975,11 @@
           "Brought the reopen rate on Brand Rep cases from 100% to 7.3% by proving a permissions defect with case data, agreeing a workaround, building a Wiki and upskilling 22 more associates, so 30 in total could handle Brand Rep assignments.",
           "Cut live contacts on a specialist queue by 90% (about 50 to 5 per week) by negotiating a buffer with capacity planning; 24 of 30 associates reached 100% audit accuracy.",
           "Created a 5-language response library (EN, IT, ES, DE, FR), bringing the empathy quality score from 87% to target in one quarter (+12%).",
-          "Co-designed and delivered a leadership program for future leaders (2022): 4 cohorts of 20, 80 participants, 4.7/5 satisfaction."
+          "Co-designed and delivered a leadership program for future leaders (2022): 4 cohorts of 20, 80 participants, 9.1/10 satisfaction."
         ]
       },
       {
-        "title": "Vendor Support Associate",
+        "title": "Seller Support Associate",
         "org": "Amazon",
         "place": "Barcelona, Spain",
         "dates": "2019 - 2020",

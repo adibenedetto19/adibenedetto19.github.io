@@ -659,7 +659,7 @@
         "Con 30 personas hay menos tiempo individual, y un riesgo real de que las relaciones se vuelvan impersonales."
       ],
       "impact": [
-        "Di a 16 asociados 8 roles de responsabilidad alineados con sus objetivos profesionales, para que el equipo funcionara por sí solo. Cada rol enviaba un resumen de una página al mes, y los roles se rotaban cada trimestre.",
+        "Asignación a 16 asociados de 8 roles de responsabilidad alineados con sus objetivos profesionales, para que el equipo funcionara por sí solo. Cada rol enviaba un resumen de una página al mes, y los roles se rotaban cada trimestre.",
         "Me eligieron responsable de las nuevas incorporaciones y del onboarding, y construí la estructura con mi equipo: más de 130 nuevas incorporaciones y más de 100 entrevistas estructuradas.",
         "El equipo de roles de responsabilidad apoyó a las nuevas incorporaciones durante su adaptación. Mi coordinadora practicó el rol de supervisora como su mentora, con una guía del rol que escribí yo. El rol se convirtió en el estándar nacional del departamento.",
         "Abrí sesiones semanales de simulación de entrevistas, 2 horas a la semana durante 6 meses. Las 10 personas que luego se promocionaron participaron."
@@ -866,7 +866,7 @@
     "story": [
       "Empecé en Italia. Estudié Economía en la Universidad de Catania, trabajé en asesoría financiera y ventas B2B de 2012 a 2015, y escribí como colaborador freelance de noticias locales para el diario La Sicilia (2012-2013).",
       "De 2015 a 2019 fui tripulante de cabina de Ryanair en Barcelona: más de 800 vuelos internacionales en un puesto crítico para la seguridad.",
-      "Entré en Amazon en 2019 como Vendor Support Associate en Barcelona. De 2020 a 2026 fui Manager en Selling Partner Support, el soporte B2B para vendedores de EMEA, al frente de equipos de 15 a 45 personas, totalmente en remoto desde abril de 2021, en 4 husos horarios.",
+      "Entré en Amazon en 2019 como Seller Support Associate en Barcelona. De 2020 a 2026 fui Manager en Selling Partner Support, el soporte B2B para vendedores de EMEA, al frente de equipos de 15 a 45 personas, totalmente en remoto desde abril de 2021, en 4 husos horarios.",
       "Desde enero de 2026 soy Learning Manager I en el centro logístico VLC1 de Castellón. Dirijo a 5 formadores para más de 500 asociados, y las 4 herramientas de L&D que construí están en producción en 10 centros logísticos de España.",
       "Vivo en Castellón de la Plana, España. Estoy abierto a trabajar en remoto (UE/EMEA) y a mudarme a Galicia."
     ],
@@ -917,11 +917,11 @@
   },
   "cv": {
     "h1": "CV",
-    "intro": "La versión pública de mi CV. El PDF tiene el mismo contenido.",
+    "intro": "CV público. El PDF tiene el mismo contenido.",
     "download": "Descargar PDF",
     "pdf": "cv/Giuseppe_Adriano_Di_Benedetto_CV_ES.pdf",
     "headline": "Responsable de Personas, Operaciones y Proyectos | Atención al cliente, Formación y Desarrollo",
-    "location": "Castellón de la Plana, España | Abierto a remoto (UE/EMEA) y a mudarme a Galicia",
+    "location": "Castellón de la Plana, España | Disponibilidad para trabajo remoto (UE/EMEA) y traslado a Galicia",
     "h_summary": "Perfil",
     "h_selected": "Logros destacados",
     "h_experience": "Experiencia",
@@ -930,30 +930,30 @@
     "h_certs": "Desarrollo de liderazgo",
     "h_writing": "Escritura y publicaciones",
     "h_languages": "Idiomas",
-    "summary": "Manager de operaciones y personas con más de 7 años en Amazon. Dirigí equipos de soporte B2B de 15 a 45 personas para vendedores de EMEA y ahora, como Learning Manager I desde enero de 2026, dirijo un equipo de 5 formadores para más de 500 asociados en VLC1. Construí 4 herramientas internas que hoy están en producción en 10 centros logísticos de España. Español e italiano nativos, inglés profesional completo (C1).",
+    "summary": "Manager de operaciones y personas con más de 7 años en Amazon. Liderazgo de equipos de soporte B2B de 15 a 45 personas para vendedores de EMEA; Learning Manager I desde enero de 2026, con un equipo de 5 formadores para más de 500 asociados en Castellón de la Plana. Diseño e implantación de 4 herramientas internas hoy en producción en 10 centros logísticos de España. Español e italiano nativos, inglés profesional completo (C1).",
     "selected": [
-      "Construí yo solo el Trainer Hub, hoy usado por 95 usuarios en 10 centros de España, en apoyo de un objetivo del 95% de cumplimiento de instructores. La gestión administrativa bajó de 3 a 7 horas a 1 a 2 horas por formador y semana, y la satisfacción de los usuarios subió de 3,8 a 4,4 sobre 5.",
-      "Di la vuelta al scorecard de L&D del centro tras una fuerte caída en un mes: de vuelta al top 10 europeo en un mes, y número 1 de Europa en calidad de la formación durante seis meses seguidos.",
-      "Único manager de primera línea en el equipo líder mundial de perfil sénior de un piloto global de calidad: diseñé los atributos Correct Outcome, Issue Resolution y Communication Proficiency y escribí el código del formulario de auditoría, definí un mecanismo de auditoría en 3 niveles con los responsables de calidad, presenté el piloto en 4 sesiones de formación y seleccioné a 52 supervisores más 52 de un grupo espejo, 104 en total; respuestas negativas de más del 65% a menos del 54% en 8 semanas, con un objetivo de menos del 55%, precisión del resultado del 78,92% al 86,92%.",
-      "Extendí una herramienta de clasificación del coaching de un piloto en un centro a 6 centros en España, con más de 10.000 asociados y unos 65 formadores: 10.912 coachings clasificados en las semanas 31 a 43, 83% de adopción en la fase piloto y 96% en VLC1, reduciendo el error de clasificación de alrededor del 25% a menos del 1%.",
-      "Dirigí un programa Kaizen con 17 supervisores (~400 asociados): 96 de 113 asociados con desviaciones en contactos en directo perdidos volvieron al objetivo (85%).",
-      "Construí Peak XT Bridge, un análisis automatizado de la brecha de capacidad del peak con 4 fuentes de datos a nivel IB/OB, proceso y login, OB 59 HC e IB 121,8 HC en 30 turnos, que permitió un plan solo de refrescos en lugar de 51 nuevas formaciones cruzadas y unas 1.000 horas de formación."
+      "Diseño e implantación de una plataforma de cumplimiento de instructores, hoy usada por 95 usuarios en 10 centros de España, en apoyo de un objetivo del 95% de cumplimiento de instructores. La gestión administrativa bajó de 3 a 7 horas a 1 a 2 horas por formador y semana, y la satisfacción de los usuarios subió de 3,8 a 4,4 sobre 5.",
+      "Recuperación del scorecard de L&D del centro tras una fuerte caída en un mes: de vuelta al top 10 europeo en un mes, y número 1 de Europa en calidad de la formación durante seis meses seguidos.",
+      "Único manager de primera línea en el equipo líder mundial de perfil sénior de un piloto global de calidad: diseño de los atributos Correct Outcome, Issue Resolution y Communication Proficiency y escribí el código del formulario de auditoría, definí un mecanismo de auditoría en 3 niveles con los responsables de calidad, presenté el piloto en 4 sesiones de formación y seleccioné a 52 supervisores más 52 de un grupo espejo, 104 en total; respuestas negativas de más del 65% a menos del 54% en 8 semanas, con un objetivo de menos del 55%, precisión del resultado del 78,92% al 86,92%.",
+      "Extensión de una herramienta de clasificación del coaching de un piloto en un centro a 6 centros en España, con más de 10.000 asociados y unos 65 formadores: 10.912 coachings clasificados en las semanas 31 a 43, 83% de adopción en la fase piloto y 96% en VLC1, reduciendo el error de clasificación de alrededor del 25% a menos del 1%.",
+      "Dirección de un programa Kaizen con 17 supervisores (~400 asociados): 96 de 113 asociados con desviaciones en contactos en directo perdidos volvieron al objetivo (85%).",
+      "Diseño de un análisis automatizado de la brecha de capacidad del peak con 4 fuentes de datos a nivel IB/OB, proceso y login, OB 59 HC e IB 121,8 HC en 30 turnos, que permitió un plan solo de refrescos en lugar de 51 nuevas formaciones cruzadas y unas 1.000 horas de formación."
     ],
     "experience": [
       {
         "title": "Learning Manager I",
-        "org": "Amazon, centro logístico VLC1",
+        "org": "Centro logístico de Amazon",
         "place": "Castellón, España",
         "dates": "ene 2026 - actualidad",
         "scope": "Manager de 5 formadores | más de 500 asociados | herramientas de L&D usadas por varios centros logísticos de España",
         "bullets": [
-          "Detecté una carencia de automatización en L&D y construí 4 herramientas internas, mantenidas de principio a fin y en producción en 10 centros de España: el Trainer Hub, la matriz de coaching GCA, el planificador de preparación y el flash de competencia.",
-          "Sustituí la planificación de formadores en hojas de cálculo por el planificador de formación, hoy el recurso oficial de planificación del centro para L&D, area managers y flow leads.",
-          "Hice el primer estudio de impacto del coaching del centro (diferencias en diferencias frente a un grupo de control emparejado, 12 semanas): +3,8 pp en rendimiento (+5,6 pp para nuevas incorporaciones y asociados con formación cruzada); informé abiertamente de que la calidad no mostró un efecto medible, tras volver a extraer los datos (de 32 a 139 casos evaluables).",
-          "Subí la satisfacción laboral de los formadores del 60% al 83% en 3 meses y la mantuve.",
-          "Me encargo de la formación de seguridad y cumplimiento (certificaciones, permisos, refrescos) con los equipos de Seguridad y Calidad: 99,9% de cumplimiento frente a un objetivo del 95% durante 5 meses.",
-          "Construí una app de planificación de instructores que redujo cada decisión de coordinación de la formación de más de 10 minutos a menos de 1 minuto en 8 turnos, con un mensaje para operaciones redactado automáticamente.",
-          "Automaticé los informes recurrentes: flash semanal de competencia, seguimiento semanal de la formación de peak, informe semanal de escalados de coaching, recordatorios diarios a formadores y conciliación mensual de horas extra."
+          "Detección de una carencia de automatización en L&D y desarrollo de 4 herramientas internas, mantenidas de principio a fin y en producción en 10 centros de España: una plataforma de cumplimiento de instructores, un marco de calidad del coaching, un planificador de preparación de personal y un informe de competencia.",
+          "Sustitución de la planificación de formadores en hojas de cálculo por el planificador de formación, hoy el recurso oficial de planificación del centro para L&D, area managers y flow leads.",
+          "Realización del primer estudio de impacto del coaching del centro (diferencias en diferencias frente a un grupo de control emparejado, 12 semanas): +3,8 pp en rendimiento (+5,6 pp para nuevas incorporaciones y asociados con formación cruzada); informé abiertamente de que la calidad no mostró un efecto medible, tras volver a extraer los datos (de 32 a 139 casos evaluables).",
+          "Aumento de la satisfacción laboral de los formadores del 60% al 83% en 3 meses y mantenimiento del nivel alcanzado.",
+          "Responsabilidad de la formación de seguridad y cumplimiento (certificaciones, permisos, refrescos) con los equipos de Seguridad y Calidad: 99,9% de cumplimiento frente a un objetivo del 95% durante 5 meses.",
+          "Desarrollo de una app de planificación de instructores que redujo cada decisión de coordinación de la formación de más de 10 minutos a menos de 1 minuto en 8 turnos, con un mensaje para operaciones redactado automáticamente.",
+          "Automatización de los informes recurrentes: flash semanal de competencia, seguimiento semanal de la formación de peak, informe semanal de escalados de coaching, recordatorios diarios a formadores y conciliación mensual de horas extra."
         ]
       },
       {
@@ -963,23 +963,23 @@
         "dates": "2020 - 2026",
         "scope": "Equipos de 15 a 45 personas | soporte B2B para vendedores de EMEA | 4 husos horarios",
         "bullets": [
-          "Mantuve un top 3 en España en CSAT de vendedores (más del 60%) y una tasa de reapertura de casos del 5% frente a un objetivo del 10%.",
-          "Subí la satisfacción de los vendedores de menos del 40% al 52,13% frente a un objetivo del 50%, encontrando qué generaba respuestas positivas y extendiendo las prácticas de las personas con mejor rendimiento.",
-          "Reduje la tasa de espera de más del 15% al 3% en 3 semanas tras el paso al remoto, analizando las 50 llamadas con más espera en 3 marketplaces y enseñando a los agentes a investigar los casos durante la llamada.",
-          "Subí la adherencia al horario del 84,23% al 93,27% (327 pb por encima del objetivo) al encontrar un fallo en el registro de pausas de la herramienta de gestión de personal y conseguir que se corrigiera.",
-          "Di a 16 asociados 8 roles de responsabilidad alineados con sus objetivos profesionales e hice autosuficiente a un equipo de 30 personas: satisfacción laboral de 3,5 a 4,7 y satisfacción con el manager de 4,2 a 5/5; 10 personas del equipo promocionadas en un año.",
-          "Diseñé un marco de onboarding usado con más de 130 nuevas incorporaciones: +8% de precisión y -12% de tiempo de gestión.",
-          "Supervisé a todas las nuevas incorporaciones de 2023-2024 (más de 100) y rediseñé con los formadores la presentación global de seguimiento (de 45 a 90 días, referencias por centro): usada para el 100% de las promociones de nuevas incorporaciones del mundo; precisión en auditorías de calidad del 83,5% al 89%.",
-          "Introduje reuniones semanales de calibración que llevaron las puntuaciones de auditoría al objetivo (96,14%, 98,52%, 100%); el formato se adoptó en todo el centro (20 reuniones en un trimestre).",
-          "Rediseñé las peticiones de análisis a fondo con un SLA de 3 niveles: casos analizados por semana de 10 a 75 (+650%), y después más de 200; más de 1.500 casos revisados en 4 marketplaces.",
-          "Bajé la tasa de reapertura en los casos Brand Rep del 100% al 7,3% demostrando un fallo de permisos con datos de casos, acordando una solución alternativa, creando una Wiki y formando a 22 asociados más, de modo que 30 en total podían gestionar la asignación Brand Rep.",
-          "Reduje un 90% los contactos en directo en una cola especializada (de unos 50 a 5 por semana) negociando un margen con planificación de capacidad; 24 de 30 asociados alcanzaron el 100% de precisión en auditoría.",
-          "Creé una biblioteca de respuestas en 5 idiomas (EN, IT, ES, DE, FR) que llevó la puntuación de calidad en empatía del 87% al objetivo en un trimestre (+12%).",
-          "Codiseñé e impartí un programa de liderazgo para futuros líderes (2022): 4 ediciones de 20 personas, 80 participantes, 4,7/5 de satisfacción."
+          "Mantenimiento de un top 3 en España en CSAT de vendedores (más del 60%) y una tasa de reapertura de casos del 5% frente a un objetivo del 10%.",
+          "Aumento de la satisfacción de los vendedores de menos del 40% al 52,13% frente a un objetivo del 50%, encontrando qué generaba respuestas positivas y extendiendo las prácticas de las personas con mejor rendimiento.",
+          "Reducción de la tasa de espera de más del 15% al 3% en 3 semanas tras el paso al remoto, analizando las 50 llamadas con más espera en 3 marketplaces y enseñando a los agentes a investigar los casos durante la llamada.",
+          "Aumento de la adherencia al horario del 84,23% al 93,27% (327 pb por encima del objetivo) al encontrar un fallo en el registro de pausas de la herramienta de gestión de personal y conseguir que se corrigiera.",
+          "Asignación a 16 asociados de 8 roles de responsabilidad alineados con sus objetivos profesionales con un equipo autosuficiente de 30 personas: satisfacción laboral de 3,5 a 4,7 y satisfacción con el manager de 4,2 a 5/5; 10 personas del equipo promocionadas en un año.",
+          "Diseño de un marco de onboarding usado con más de 130 nuevas incorporaciones: +8% de precisión y -12% de tiempo de gestión.",
+          "Supervisión de todas las nuevas incorporaciones de 2023-2024 (más de 100) y rediseño con los formadores de la presentación global de seguimiento (de 45 a 90 días, referencias por centro): usada para el 100% de las promociones de nuevas incorporaciones del mundo; precisión en auditorías de calidad del 83,5% al 89%.",
+          "Introducción de reuniones semanales de calibración que llevaron las puntuaciones de auditoría al objetivo (96,14%, 98,52%, 100%); el formato se adoptó en todo el centro (20 reuniones en un trimestre).",
+          "Rediseño de las peticiones de análisis a fondo con un SLA de 3 niveles: casos analizados por semana de 10 a 75 (+650%), y después más de 200; más de 1.500 casos revisados en 4 marketplaces.",
+          "Reducción de la tasa de reapertura en los casos Brand Rep del 100% al 7,3% demostrando un fallo de permisos con datos de casos, acordando una solución alternativa, creando una Wiki y formando a 22 asociados más, de modo que 30 en total podían gestionar la asignación Brand Rep.",
+          "Reducción del 90% de los contactos en directo en una cola especializada (de unos 50 a 5 por semana) negociando un margen con planificación de capacidad; 24 de 30 asociados alcanzaron el 100% de precisión en auditoría.",
+          "Creación de una biblioteca de respuestas en 5 idiomas (EN, IT, ES, DE, FR) que llevó la puntuación de calidad en empatía del 87% al objetivo en un trimestre (+12%).",
+          "Codiseño e impartición de un programa de liderazgo para futuros líderes (2022): 4 ediciones de 20 personas, 80 participantes, 9,1/10 de satisfacción."
         ]
       },
       {
-        "title": "Vendor Support Associate",
+        "title": "Seller Support Associate",
         "org": "Amazon",
         "place": "Barcelona, España",
         "dates": "2019 - 2020",
