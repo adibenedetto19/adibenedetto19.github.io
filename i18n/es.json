@@ -131,7 +131,10 @@
     ],
     "badges_label": "Además",
     "story": "De la aviación a people manager en Amazon, y ahora creo mis propias herramientas con IA.",
-    "featured_more": "Más casos prácticos"
+    "featured_more": "Más casos prácticos",
+    "contact_copy_email": "Copiar correo",
+    "contact_cv_en": "Descargar CV (PDF inglés)",
+    "contact_cv_es": "Descargar CV (PDF español)"
   },
   "tags": {
     "label": "Áreas",
@@ -177,7 +180,9 @@
     "learnings": "Aprendizajes y Reflexión",
     "open_standalone": "Abrir página individual →",
     "responsibility": "Mi Responsabilidad y Enfoque",
-    "standalone_page": "Página individual →"
+    "standalone_page": "Página individual →",
+    "prev_label": "Anterior:",
+    "next_label": "Siguiente:"
   },
   "cs": {
     "cs1": {
@@ -289,7 +294,8 @@
           ]
         ]
       },
-      "code": "Caso 01 · Innovación Digital y L&D"
+      "code": "Caso 01 · Innovación Digital y L&D",
+      "dir_metric": "3–7 h → 1–2 h/sem · 10 centros"
     },
     "cs2": {
       "title": "Un piloto global de calidad, con la mirada de primera línea",
@@ -382,7 +388,8 @@
           "label": "tasa de reapertura"
         }
       ],
-      "code": "Caso 02 · Programa Global y Calidad"
+      "code": "Caso 02 · Programa Global y Calidad",
+      "dir_metric": ">65% → <54% resp. neg."
     },
     "cs3": {
       "title": "Un planificador de formación: de más de 10 minutos a menos de 1 por decisión",
@@ -476,7 +483,8 @@
           ]
         ]
       },
-      "code": "Caso 03 · Planificación de Plantilla y L&D"
+      "code": "Caso 03 · Planificación de Plantilla y L&D",
+      "dir_metric": "10+ min → <1 min · 8 turnos"
     },
     "cs4": {
       "title": "Datos de coaching fiables: de 1 error de cada 4 a menos del 1%",
@@ -573,7 +581,8 @@
           ]
         ]
       },
-      "code": "Caso 04 · Innovación Digital y Calidad del Dato"
+      "code": "Caso 04 · Innovación Digital y Calidad del Dato",
+      "dir_metric": "~25% → <1% · 10.912 registros"
     },
     "cs5": {
       "title": "Más de 100 nuevas incorporaciones: seguimiento hasta el día 90, adoptado a nivel global",
@@ -659,7 +668,8 @@
           "label": "de las promociones del mundo con seguimiento"
         }
       ],
-      "code": "Caso 05 · Onboarding Global y Formación"
+      "code": "Caso 05 · Onboarding Global y Formación",
+      "dir_metric": "83,5% → 89% · 230+ altas"
     },
     "cs6": {
       "title": "De un equipo de 30 a 10 promociones en un año",
@@ -740,7 +750,8 @@
           "label": "promociones en 2023"
         }
       ],
-      "code": "Caso 06 · Liderazgo de Personas y Talento"
+      "code": "Caso 06 · Liderazgo de Personas y Talento",
+      "dir_metric": "3,5 → 4,7/5 · 10 promociones"
     },
     "cs7": {
       "title": "Desbloquear a más de 100 titulares de marca sin esperar al arreglo",
@@ -823,7 +834,8 @@
           "label": "casos resueltos en 5 semanas"
         }
       ],
-      "code": "Caso 07 · Operaciones y Causa Raíz"
+      "code": "Caso 07 · Operaciones y Causa Raíz",
+      "dir_metric": "100% → 7,3% reaperturas"
     },
     "cs8": {
       "title": "Peak XT Bridge: un plan solo de refrescos en lugar de 51 nuevas formaciones cruzadas",
@@ -876,7 +888,8 @@
           "label": "nuevas formaciones cruzadas evitadas"
         }
       ],
-      "code": "Caso 08 · Planificación de Capacidad y Analítica"
+      "code": "Caso 08 · Planificación de Capacidad y Analítica",
+      "dir_metric": "51 XT evitadas · ~1.000 h"
     }
   },
   "about": {

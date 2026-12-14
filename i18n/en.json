@@ -131,7 +131,10 @@
     ],
     "badges_label": "Also",
     "story": "From aviation to people manager at Amazon, now building my own tools with AI.",
-    "featured_more": "More case studies"
+    "featured_more": "More case studies",
+    "contact_copy_email": "Copy email",
+    "contact_cv_en": "Download CV (English PDF)",
+    "contact_cv_es": "Download CV (Spanish PDF)"
   },
   "tags": {
     "label": "Areas",
@@ -177,7 +180,9 @@
     "learnings": "Learnings & Reflection",
     "open_standalone": "Open standalone page →",
     "responsibility": "My Responsibility & Approach",
-    "standalone_page": "Standalone page →"
+    "standalone_page": "Standalone page →",
+    "prev_label": "Previous:",
+    "next_label": "Next:"
   },
   "cs": {
     "cs1": {
@@ -289,7 +294,8 @@
           ]
         ]
       },
-      "code": "Case 01 · Digital Innovation & L&D"
+      "code": "Case 01 · Digital Innovation & L&D",
+      "dir_metric": "3–7 h → 1–2 h/wk · 10 sites"
     },
     "cs2": {
       "title": "A global quality pilot, with a first-line view",
@@ -382,7 +388,8 @@
           "label": "reopen rate"
         }
       ],
-      "code": "Case 02 · Global Program & Quality"
+      "code": "Case 02 · Global Program & Quality",
+      "dir_metric": ">65% → <54% neg. resp."
     },
     "cs3": {
       "title": "A readiness planner: from 10+ minutes to under 1 minute per decision",
@@ -476,7 +483,8 @@
           ]
         ]
       },
-      "code": "Case 03 · Workforce Planning & L&D"
+      "code": "Case 03 · Workforce Planning & L&D",
+      "dir_metric": "10+ min → <1 min · 8 shifts"
     },
     "cs4": {
       "title": "Coaching data you can trust: from 1 in 4 errors to under 1%",
@@ -573,7 +581,8 @@
           ]
         ]
       },
-      "code": "Case 04 · Digital Innovation & Data Quality"
+      "code": "Case 04 · Digital Innovation & Data Quality",
+      "dir_metric": "~25% → <1% · 10,912 logs"
     },
     "cs5": {
       "title": "100+ new hires: a ramp-up tracked to day 90, adopted globally",
@@ -659,7 +668,8 @@
           "label": "of new-hire batches worldwide tracked"
         }
       ],
-      "code": "Case 05 · Global Onboarding & Learning"
+      "code": "Case 05 · Global Onboarding & Learning",
+      "dir_metric": "83.5% → 89% · 230+ hires"
     },
     "cs6": {
       "title": "From a team of 30 to 10 promotions in a year",
@@ -740,7 +750,8 @@
           "label": "promotions in 2023"
         }
       ],
-      "code": "Case 06 · People Leadership & Talent"
+      "code": "Case 06 · People Leadership & Talent",
+      "dir_metric": "3.5 → 4.7/5 · 10 promotions"
     },
     "cs7": {
       "title": "Unblocking 100+ brand owners without waiting for the fix",
@@ -823,7 +834,8 @@
           "label": "cases resolved in 5 weeks"
         }
       ],
-      "code": "Case 07 · Operations & Root Cause"
+      "code": "Case 07 · Operations & Root Cause",
+      "dir_metric": "100% → 7.3% reopen"
     },
     "cs8": {
       "title": "Peak XT Bridge: a refresher-only plan instead of 51 new cross-trainings",
@@ -876,7 +888,8 @@
           "label": "new cross-trainings avoided"
         }
       ],
-      "code": "Case 08 · Capacity Planning & Analytics"
+      "code": "Case 08 · Capacity Planning & Analytics",
+      "dir_metric": "51 XTs avoided · ~1,000 h"
     }
   },
   "about": {
