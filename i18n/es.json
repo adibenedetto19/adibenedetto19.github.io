@@ -13,7 +13,8 @@
     "testimonials": "Recomendaciones",
     "cv": "CV",
     "contact": "Contacto",
-    "label": "Principal"
+    "label": "Principal",
+    "pdf_cv": "CV PDF"
   },
   "pages": {
     "home": {
@@ -144,7 +145,10 @@
     "h1": "Casos prácticos",
     "intro": "Ocho historias de mi trabajo en Amazon: herramientas, calidad, personas y operaciones. Cada una es una presentación corta: la situación, el reto con las cifras de partida, lo que hice yo, el resultado y lo que haría de otra forma.",
     "tabs_label": "Elige un caso",
-    "group_label": "Grupo"
+    "group_label": "Grupo",
+    "kicker": "Casos de Éxito",
+    "copy_link": "Copiar enlace directo",
+    "read_dossier": "Leer caso completo →"
   },
   "cs_t": {
     "situation": "Situación",
@@ -166,7 +170,14 @@
     "chip_from": "de",
     "chip_to": "a",
     "diagram_label": "Cómo funciona",
-    "side_steps": "pasos, solo lo que hice yo"
+    "side_steps": "pasos, solo lo que hice yo",
+    "baseline": "Punto de partida",
+    "context": "Contexto y Reto",
+    "jump_breakdown": "Ver desglose completo ↓",
+    "learnings": "Aprendizajes y Reflexión",
+    "open_standalone": "Abrir página individual →",
+    "responsibility": "Mi Responsabilidad y Enfoque",
+    "standalone_page": "Página individual →"
   },
   "cs": {
     "cs1": {
@@ -277,7 +288,8 @@
             ]
           ]
         ]
-      }
+      },
+      "code": "Caso 01 · Innovación Digital y L&D"
     },
     "cs2": {
       "title": "Un piloto global de calidad, con la mirada de primera línea",
@@ -369,7 +381,8 @@
           "to": "13,07%",
           "label": "tasa de reapertura"
         }
-      ]
+      ],
+      "code": "Caso 02 · Programa Global y Calidad"
     },
     "cs3": {
       "title": "Un planificador de formación: de más de 10 minutos a menos de 1 por decisión",
@@ -462,7 +475,8 @@
             ]
           ]
         ]
-      }
+      },
+      "code": "Caso 03 · Planificación de Plantilla y L&D"
     },
     "cs4": {
       "title": "Datos de coaching fiables: de 1 error de cada 4 a menos del 1%",
@@ -558,7 +572,8 @@
             ]
           ]
         ]
-      }
+      },
+      "code": "Caso 04 · Innovación Digital y Calidad del Dato"
     },
     "cs5": {
       "title": "Más de 100 nuevas incorporaciones: seguimiento hasta el día 90, adoptado a nivel global",
@@ -643,7 +658,8 @@
           "to": "100%",
           "label": "de las promociones del mundo con seguimiento"
         }
-      ]
+      ],
+      "code": "Caso 05 · Onboarding Global y Formación"
     },
     "cs6": {
       "title": "De un equipo de 30 a 10 promociones en un año",
@@ -723,7 +739,8 @@
           "to": "10",
           "label": "promociones en 2023"
         }
-      ]
+      ],
+      "code": "Caso 06 · Liderazgo de Personas y Talento"
     },
     "cs7": {
       "title": "Desbloquear a más de 100 titulares de marca sin esperar al arreglo",
@@ -805,7 +822,8 @@
           "to": "300+",
           "label": "casos resueltos en 5 semanas"
         }
-      ]
+      ],
+      "code": "Caso 07 · Operaciones y Causa Raíz"
     },
     "cs8": {
       "title": "Peak XT Bridge: un plan solo de refrescos en lugar de 51 nuevas formaciones cruzadas",
@@ -857,7 +875,8 @@
           "to": "51",
           "label": "nuevas formaciones cruzadas evitadas"
         }
-      ]
+      ],
+      "code": "Caso 08 · Planificación de Capacidad y Analítica"
     }
   },
   "about": {
@@ -897,7 +916,9 @@
       "title": "La poesia sull'albero",
       "meta": "Poemario · Pagine, 2016",
       "link": "Ver el libro en Amazon"
-    }
+    },
+    "kicker": "Trayectoria",
+    "lead": "De Economía y periodismo local en Italia a más de 800 vuelos en Ryanair y más de 7 años liderando personas, operaciones y formación en Amazon."
   },
   "testimonials": {
     "h1": "Recomendaciones",
@@ -913,7 +934,13 @@
     "date_domenico": "18 abr 2023",
     "date_dominika": "9 sep 2024",
     "date_veronica": "31 ene 2023",
-    "date_augusta": "9 feb 2023"
+    "date_augusta": "9 feb 2023",
+    "kicker": "Avales de Responsables y Equipo",
+    "ctx_melissa": "Respalda: Liderazgo de Personas, Delegación y Caso 06 (10 Promociones)",
+    "ctx_domenico": "Respalda: Liderazgo EMEA, Relación con Stakeholders y Resultados Analíticos",
+    "ctx_veronica": "Respalda: Desarrollo de Carrera y Alineación de Negocio",
+    "ctx_dominika": "Respalda: Cohesión de Equipo, Empatía y Cumplimiento de Objetivos",
+    "ctx_augusta": "Respalda: Ejecución Organizada y Liderazgo Cercano"
   },
   "cv": {
     "h1": "CV",
@@ -1022,14 +1049,23 @@
     ],
     "certs": "Programas de liderazgo de Amazon | Entrevistador conductual certificado | Facilitador certificado, formación en liderazgo para mandos intermedios | Taller Leading through Communication, Amazon (2026)",
     "writing": "Autor del poemario \"La poesia sull'albero\" (Pagine, 2016) | Poemas en las antologías \"I nuovi autori 2015\" (Demito Editore, 2015) y \"Tracce\" (Pagine, 2015)",
-    "languages": "Español (nativo) | Italiano (nativo) | Inglés (C1, competencia profesional completa)"
+    "languages": "Español (nativo) | Italiano (nativo) | Inglés (C1, competencia profesional completa)",
+    "kicker": "Currículum Vitae",
+    "download_alt": "Descargar PDF en inglés",
+    "pdf_alt": "cv/Giuseppe_Adriano_Di_Benedetto_CV_EN.pdf",
+    "see_cases": "Ver los 8 casos completos →",
+    "exp_sub": "11 años entre aviación de alta seguridad, gestión remota en EMEA y L&D en logística europea."
   },
   "contact": {
     "h1": "Contacto",
     "intro": "La mejor forma de contactarme es por email. También estoy en LinkedIn.",
     "email_label": "Email",
     "linkedin_label": "LinkedIn",
-    "based": "Vivo en Castellón de la Plana, España. Abierto a trabajo en remoto (UE/EMEA) y a mudarme a Galicia."
+    "based": "Vivo en Castellón de la Plana, España. Abierto a trabajo en remoto (UE/EMEA) y a mudarme a Galicia.",
+    "kicker": "Canales Directos",
+    "cv_label": "CV (PDF)",
+    "location_label": "Ubicación",
+    "note": "Escríbeme directamente con los detalles de la posición o para coordinar una breve llamada introductoria."
   },
   "footer": {
     "note": "Web personal. Las opiniones expresadas aquí son solo mías.",
@@ -1039,5 +1075,13 @@
     "h1": "Página no encontrada",
     "text": "Esta página no existe. Prueba con la página de inicio.",
     "home": "Ir a la página de inicio"
+  },
+  "filters": {
+    "all": "Todos (8)",
+    "label": "Filtrar por área:",
+    "operations": "Operaciones y Calidad",
+    "people": "Personas y Formación",
+    "support": "Soporte y Escalaciones",
+    "tools": "Herramientas Digitales e IA"
   }
 }

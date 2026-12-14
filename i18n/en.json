@@ -13,7 +13,8 @@
     "testimonials": "Testimonials",
     "cv": "CV",
     "contact": "Contact",
-    "label": "Main"
+    "label": "Main",
+    "pdf_cv": "PDF CV"
   },
   "pages": {
     "home": {
@@ -144,7 +145,10 @@
     "h1": "Case studies",
     "intro": "Eight stories from my work at Amazon: tools, quality, people and operations. Each one is a short deck: the situation, the challenge with the starting numbers, what I did myself, the result and what I would do differently.",
     "tabs_label": "Choose a case study",
-    "group_label": "Group"
+    "group_label": "Group",
+    "kicker": "Executive Dossiers",
+    "copy_link": "Copy direct link",
+    "read_dossier": "Read full case study →"
   },
   "cs_t": {
     "situation": "Situation",
@@ -166,7 +170,14 @@
     "chip_from": "from",
     "chip_to": "to",
     "diagram_label": "How it works",
-    "side_steps": "steps, only what I did myself"
+    "side_steps": "steps, only what I did myself",
+    "baseline": "Starting baseline",
+    "context": "Context & Challenge",
+    "jump_breakdown": "Jump to breakdown ↓",
+    "learnings": "Learnings & Reflection",
+    "open_standalone": "Open standalone page →",
+    "responsibility": "My Responsibility & Approach",
+    "standalone_page": "Standalone page →"
   },
   "cs": {
     "cs1": {
@@ -277,7 +288,8 @@
             ]
           ]
         ]
-      }
+      },
+      "code": "Case 01 · Digital Innovation & L&D"
     },
     "cs2": {
       "title": "A global quality pilot, with a first-line view",
@@ -369,7 +381,8 @@
           "to": "13.07%",
           "label": "reopen rate"
         }
-      ]
+      ],
+      "code": "Case 02 · Global Program & Quality"
     },
     "cs3": {
       "title": "A readiness planner: from 10+ minutes to under 1 minute per decision",
@@ -462,7 +475,8 @@
             ]
           ]
         ]
-      }
+      },
+      "code": "Case 03 · Workforce Planning & L&D"
     },
     "cs4": {
       "title": "Coaching data you can trust: from 1 in 4 errors to under 1%",
@@ -558,7 +572,8 @@
             ]
           ]
         ]
-      }
+      },
+      "code": "Case 04 · Digital Innovation & Data Quality"
     },
     "cs5": {
       "title": "100+ new hires: a ramp-up tracked to day 90, adopted globally",
@@ -643,7 +658,8 @@
           "to": "100%",
           "label": "of new-hire batches worldwide tracked"
         }
-      ]
+      ],
+      "code": "Case 05 · Global Onboarding & Learning"
     },
     "cs6": {
       "title": "From a team of 30 to 10 promotions in a year",
@@ -723,7 +739,8 @@
           "to": "10",
           "label": "promotions in 2023"
         }
-      ]
+      ],
+      "code": "Case 06 · People Leadership & Talent"
     },
     "cs7": {
       "title": "Unblocking 100+ brand owners without waiting for the fix",
@@ -805,7 +822,8 @@
           "to": "300+",
           "label": "cases resolved in 5 weeks"
         }
-      ]
+      ],
+      "code": "Case 07 · Operations & Root Cause"
     },
     "cs8": {
       "title": "Peak XT Bridge: a refresher-only plan instead of 51 new cross-trainings",
@@ -857,7 +875,8 @@
           "to": "51",
           "label": "new cross-trainings avoided"
         }
-      ]
+      ],
+      "code": "Case 08 · Capacity Planning & Analytics"
     }
   },
   "about": {
@@ -897,7 +916,9 @@
       "title": "La poesia sull'albero",
       "meta": "Poetry collection · Pagine, 2016",
       "link": "See the book on Amazon"
-    }
+    },
+    "kicker": "Background",
+    "lead": "From Economics and local journalism in Italy to 800+ flights at Ryanair and 7+ years leading people, operations, and learning at Amazon."
   },
   "testimonials": {
     "h1": "Testimonials",
@@ -913,7 +934,13 @@
     "date_domenico": "18 Apr 2023",
     "date_dominika": "9 Sep 2024",
     "date_veronica": "31 Jan 2023",
-    "date_augusta": "9 Feb 2023"
+    "date_augusta": "9 Feb 2023",
+    "kicker": "Manager & Team Endorsements",
+    "ctx_melissa": "Supports: People Leadership, Delegation & Case 06 (10 Promotions)",
+    "ctx_domenico": "Supports: EMEA Leadership, Stakeholder Management & Analytical Execution",
+    "ctx_veronica": "Supports: Career Development & Business Alignment",
+    "ctx_dominika": "Supports: Team Cohesion, Empathy & Goal Delivery",
+    "ctx_augusta": "Supports: Structured Execution & Approachable Leadership"
   },
   "cv": {
     "h1": "CV",
@@ -1022,14 +1049,23 @@
     ],
     "certs": "Amazon leadership programs | Certified behavioral interviewer | Certified facilitator, mid-level leadership training | Leading through Communication workshop, Amazon (2026)",
     "writing": "Author of the poetry collection \"La poesia sull'albero\" (Pagine, 2016) | Poems in the anthologies \"I nuovi autori 2015\" (Demito Editore, 2015) and \"Tracce\" (Pagine, 2015)",
-    "languages": "Spanish (native) | Italian (native) | English (C1, full professional proficiency)"
+    "languages": "Spanish (native) | Italian (native) | English (C1, full professional proficiency)",
+    "kicker": "Curriculum Vitae",
+    "download_alt": "Download Spanish PDF",
+    "pdf_alt": "cv/Giuseppe_Adriano_Di_Benedetto_CV_ES.pdf",
+    "see_cases": "See full 8 case studies →",
+    "exp_sub": "11 years spanning safety-critical aviation, remote EMEA management, and European fulfillment L&D."
   },
   "contact": {
     "h1": "Contact",
     "intro": "The best way to reach me is by email. I'm also on LinkedIn.",
     "email_label": "Email",
     "linkedin_label": "LinkedIn",
-    "based": "Based in Castellón de la Plana, Spain. Open to remote work (EU/EMEA) and to relocating to Galicia."
+    "based": "Based in Castellón de la Plana, Spain. Open to remote work (EU/EMEA) and to relocating to Galicia.",
+    "kicker": "Direct Channels",
+    "cv_label": "CV (PDF)",
+    "location_label": "Location",
+    "note": "Write directly with role details or to schedule a brief introductory call."
   },
   "footer": {
     "note": "Personal website. The views here are my own.",
@@ -1039,5 +1075,13 @@
     "h1": "Page not found",
     "text": "This page does not exist. Try the home page.",
     "home": "Go to the home page"
+  },
+  "filters": {
+    "all": "All (8)",
+    "label": "Filter by area:",
+    "operations": "Operations & Quality",
+    "people": "People & Learning",
+    "support": "Support & Escalations",
+    "tools": "Digital & AI Tools"
   }
 }

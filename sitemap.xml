@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://adibenedetto19.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adibenedetto19.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adibenedetto19.github.io/es/"/>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://adibenedetto19.github.io/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adibenedetto19.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adibenedetto19.github.io/es/"/>
+    <priority>0.9</priority>
+  </url>
+  <url><loc>https://adibenedetto19.github.io/case-studies.html</loc><priority>0.9</priority></url>
+  <url><loc>https://adibenedetto19.github.io/cv.html</loc><priority>0.9</priority></url>
+  <url><loc>https://adibenedetto19.github.io/about.html</loc><priority>0.7</priority></url>
+  <url><loc>https://adibenedetto19.github.io/testimonials.html</loc><priority>0.8</priority></url>
+  <url><loc>https://adibenedetto19.github.io/contact.html</loc><priority>0.7</priority></url>
+  <url><loc>https://adibenedetto19.github.io/projects/remote-team-promotions.html</loc><priority>0.8</priority></url>
+  <url><loc>https://adibenedetto19.github.io/projects/global-quality-pilot.html</loc><priority>0.8</priority></url>
+  <url><loc>https://adibenedetto19.github.io/projects/national-learning-portal.html</loc><priority>0.8</priority></url>
+  <url><loc>https://adibenedetto19.github.io/projects/brand-permissions.html</loc><priority>0.8</priority></url>
+  <url><loc>https://adibenedetto19.github.io/projects/new-hire-90-day-onboarding.html</loc><priority>0.8</priority></url>
+  <url><loc>https://adibenedetto19.github.io/projects/peak-xt-bridge.html</loc><priority>0.8</priority></url>
+  <url><loc>https://adibenedetto19.github.io/projects/coaching-classification-tool.html</loc><priority>0.8</priority></url>
+  <url><loc>https://adibenedetto19.github.io/projects/training-readiness-planner.html</loc><priority>0.8</priority></url>
+</urlset>
