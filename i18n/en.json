@@ -117,7 +117,7 @@
       },
       {
         "title": "Always improving",
-        "text": "With AI as my coding partner I built 4 tools now in production across 10 sites in Spain, with no development team."
+        "text": "With AI as my coding partner I built 4 tools now in production across 10 sites in Spain."
       },
       {
         "title": "Challenges are opportunities",
@@ -182,12 +182,14 @@
     "responsibility": "My Responsibility & Approach",
     "standalone_page": "Standalone page →",
     "prev_label": "Previous:",
-    "next_label": "Next:"
+    "next_label": "Next:",
+    "part1": "Part 1 — Project management: the workflow",
+    "part2": "Part 2 — Creation and implementation of the idea"
   },
   "cs": {
     "cs1": {
-      "title": "A national learning portal, built without a development team",
-      "summary": "Built alone with Claude Opus 5.0: admin from 3 to 7 hours to 1 to 2 hours per trainer per week, across 10 sites, with 95 users.",
+      "title": "Instructor compliance at 95% across 10 sites in Spain",
+      "summary": "95% instructor compliance with manual exceptions, and admin down from 3 to 7 hours to 1 to 2 hours per trainer per week, across 10 sites with 95 users.",
       "situation": [
         "Trainers and local managers across Amazon's fulfillment network in Spain handled about 20 recurring tasks through different processes and data sources. Senior managers had no national view. The Hub is now used by 95 users across 10 ES FCs."
       ],
@@ -199,14 +201,14 @@
         "No consistent way to oversee trainer quality, performance and hours across sites. Instructor eligibility was checked by hand, using four dashboards, CSV exports and manual tracking."
       ],
       "impact": [
-        "I designed and built the national learning portal alone, using Claude Opus 5.0 as my coding partner, from the first idea to rollout. I had only testers in the rollout.",
+        "Design and build of the national learning portal with AI-assisted development (Claude Opus 5.0), from the first idea to rollout, with testers supporting the rollout.",
         "From first build to version 3.5.9, with 190+ incremental updates shaped by trainer feedback. It crosses quality, productivity and instructor hours in the last 180 days: 1 miss is a warning, 2 or 3 misses mean action required, with a maximum action duration of 12 weeks.",
         "One access point: local managers see their site, senior managers see the whole country. A Quick link button opens a pre-filled ticket to the Learning team and sends the request in exactly 2 clicks."
       ],
       "highlights": [
         {
           "num": "95%",
-          "label": "instructor compliance target supported by the Hub, with manager exceptions where there is a specific reason"
+          "label": "instructor compliance achieved, with manager exceptions where there is a specific reason"
         },
         {
           "num": "10 sites",
@@ -295,10 +297,22 @@
         ]
       },
       "code": "Case 01 · Digital Innovation & L&D",
-      "dir_metric": "3–7 h → 1–2 h/wk · 10 sites"
+      "dir_metric": "3–7 h → 1–2 h/wk · 10 sites",
+      "pm": [
+        "Assess: the project arrived ready-made from senior Learning managers, with quality and performance thresholds set centrally and one pre-existing rule, 10 teaching hours in 180 days. The local reality of each site still had to be mapped before any launch.",
+        "Plan: a 30-day delivery sequence, with design and alignment in May and June, a manager session with video and simulation in the first week of July, a video for trainers in the second week, an exam to track understanding and completion in the third week, and a review to push missing people in the fourth week. Official launch on day 31, 1 August.",
+        "Align and execute: national alignment with local managers at 10 sites. Local teams executed in their own areas and met their deadlines under central coordination; direct intervention stayed on Learning delivery and communication.",
+        "Monitor: weekly flash, dashboard, ticket support inside the tool and an offline guide shared nationally with trainers, so adoption and exceptions stayed visible after launch."
+      ],
+      "creation": [
+        "Design of a national instructor compliance platform crossing quality, productivity and instructor teaching hours over the last 180 days, with thresholds of at least 95% quality, at least 95% performance and at least 10 teaching hours.",
+        "Eligibility logic made visible and actionable: 1 miss is a warning, 2 or 3 misses mean action required, with actions such as removing rights, exempting or an action plan, maximum 12 weeks, all timestamped. Manager exceptions remain possible where there is a specific reason, and managers have the last word.",
+        "One access point for about 20 recurring tasks: local managers see their site, senior managers see the whole country. A quick-link button opens a pre-filled ticket to the Learning team and sends the request in exactly 2 clicks.",
+        "Built and iterated with AI-assisted development, from the first version to version 3.5.9, with 190+ incremental updates shaped by trainer feedback. Now used by 95 users across 10 sites in Spain."
+      ]
     },
     "cs2": {
-      "title": "A global quality pilot, with a first-line view",
+      "title": "Negative responses from above 65% to under 54% in 8 weeks",
       "summary": "The only first-line manager in a worldwide lead team: negative responses from above 65% to under 54% in 8 weeks, against a target of under 55%.",
       "situation": [
         "Reducing negative seller responses became the main focus of the business.",
@@ -389,7 +403,19 @@
         }
       ],
       "code": "Case 02 · Global Program & Quality",
-      "dir_metric": ">65% → <54% neg. resp."
+      "dir_metric": ">65% → <54% neg. resp.",
+      "pm": [
+        "Assess: the pilot arrived ready-made, with scope and goal defined centrally. The work was translating it onto the territory: supervisors doubted the target was realistic and feared extra workload.",
+        "Plan: a 90-day plan, 4 weeks of preparation and 8 weeks of pilot, with 52 supervisors in the pilot group and 52 in a mirror group, 104 in total, across four time zones.",
+        "Align and execute: introduction in 4 regional training sessions, with local managers training the subject matter experts in their teams. Local teams executed in their areas under central coordination; direct intervention stayed on training delivery and communication.",
+        "Monitor: 2 office hours per week covering every time zone, a ticketing route for issues, weekly completion checks and regular flash updates during the 6-week pilot."
+      ],
+      "creation": [
+        "Design of the three assessment attributes used to judge a seller interaction: Correct Outcome, Issue Resolution and Communication Proficiency. No shared attributes existed before.",
+        "Audit form coded with development team support, so assessments were recorded in a standard way across countries and time zones.",
+        "A 3-tier audit mechanism defined with the quality managers to set coaching urgency, with delegation of audits to subject matter experts as the main mitigation for supervisor workload.",
+        "The assessment framework later became the global quality standard, and the tiered audit mechanism was adopted beyond the pilot."
+      ]
     },
     "cs3": {
       "title": "A readiness planner: from 10+ minutes to under 1 minute per decision",
@@ -484,20 +510,32 @@
         ]
       },
       "code": "Case 03 · Workforce Planning & L&D",
-      "dir_metric": "10+ min → <1 min · 8 shifts"
+      "dir_metric": "10+ min → <1 min · 8 shifts",
+      "pm": [
+        "Assess: about 50% of requested or planned training was being cancelled before delivery, because operational volume, coverage and instructor availability were not crossed properly in planning.",
+        "Plan: 30 days of preparation and design with IT, then a 30-day Learning trial running in parallel with the old method, so nothing depended on an unproven tool.",
+        "Align and execute: from day 61 the planner was active for all departments, with onboarding sessions matched to each department's needs, a practical demonstration and a FAQ. Departments executed in their own areas under central coordination; direct intervention stayed on Learning delivery and communication.",
+        "Monitor: weekly office hour, in-app ticketing for bug reports and feedback, FAQ updated from real questions and a weekly flash. By day 91, results review and handover to local points of contact."
+      ],
+      "creation": [
+        "Design of a workforce readiness planner replacing spreadsheets across 8 shifts, crossing the whole-site schedule, attendance, active headcount in real time, the skill matrix and certifications, expected volumes and historical productivity.",
+        "Coverage logic that calculates productivity and coverage gaps and the resulting training or recruiting needs, by process and shift, in daily and weekly calendar views with conflict checks.",
+        "Training requests through a quick link from Operations, or planned directly by trainers, with request status tracked as pending, planned, executed, cancelled or rescheduled.",
+        "Built and iterated through 8 major versions and 80+ minor updates, including an instructor planning view, an auto-written message for operations and a weekly proficiency report. Now the site's official planning resource, with 27 users."
+      ]
     },
     "cs4": {
-      "title": "Coaching data you can trust: from 1 in 4 errors to under 1%",
-      "summary": "A coaching classification tool in 11 languages: errors from about 25% to under 1%, now at 6 sites covering over 10,000 associates, with 83% adoption in the pilot phase.",
+      "title": "Coaching data you can trust: from 30% of sessions lost to zero",
+      "summary": "About 30% of coaching sessions were never registered. After the rollout: 100% registration, zero sessions lost, and classification errors from about 25% to under 1%, at 6 sites covering over 10,000 associates.",
       "situation": [
-        "At my site, coaching sessions were logged as free text. Managers could not reliably tell which coaching was about quality and which about performance."
+        "Coaching sessions were logged as free text. About 30% of sessions were never registered at all, lost before they could be counted. Of the sessions that were registered, managers could not reliably tell which coaching was about quality and which about performance."
       ],
       "start": {
-        "num": "~25%",
-        "label": "of coaching sessions in the wrong category, about 1 in 4"
+        "num": "~30%",
+        "label": "of coaching sessions never registered at all"
       },
       "challenge": [
-        "Wrong categories made every coaching report unreliable."
+        "Incomplete and unreliable data at the same time: sessions missing entirely, and about 1 in 4 registered sessions in the wrong category, so every coaching report was unreliable."
       ],
       "impact": [
         "I built a coaching classification tool, with Claude Opus 5.0 as my coding partner. It uses a script and framework with 28 subcategories, so coaching is recorded and classified in a standard way.",
@@ -506,8 +544,12 @@
       ],
       "highlights": [
         {
+          "num": "100%",
+          "label": "registration, zero sessions lost"
+        },
+        {
           "num": "83%",
-          "label": "adoption in the 6-week pilot phase, 96% at the pilot site VLC1, then full adoption"
+          "label": "adoption in the 8-week first round, 96% at the pilot site VLC1, then full adoption"
         },
         {
           "num": "10,912",
@@ -515,6 +557,11 @@
         }
       ],
       "bars": [
+        {
+          "label": "Coaching sessions never registered",
+          "from_t": "~30%",
+          "to_t": "0%"
+        },
         {
           "label": "Coaching sessions in the wrong category",
           "from_t": "~25%",
@@ -582,7 +629,19 @@
         ]
       },
       "code": "Case 04 · Digital Innovation & Data Quality",
-      "dir_metric": "~25% → <1% · 10,912 logs"
+      "dir_metric": "~30% lost → 0 · 10,912 logs",
+      "pm": [
+        "Assess: the baseline was measured first. About 30% of coaching sessions were never registered at all, and of those registered, about 1 in 4 sat in the wrong category.",
+        "Plan: delivery in waves. A pilot at one site, then four sites concurrently within 30 days, then a second wave for the site that pushed back on workload, launched together with a sixth site.",
+        "Align and execute: one training session per site, recorded for absentees, with mandatory sign-off to track completion and a 30-day onboarding per site. Local teams executed in their own areas and met their deadlines under central coordination; direct intervention stayed on training delivery and communication. The pushback site was not forced: it joined in the second wave, in November.",
+        "Monitor: weekly and monthly flash with a dashboard updated every 24 hours, in-app ticketing for feedback and issues, and a FAQ maintained from real questions."
+      ],
+      "creation": [
+        "Design of a standard classification framework replacing free text: 6 main reasons and 28 subcategories, so coaching is recorded and classified the same way at every site and the right choice is the easy choice.",
+        "Interface in 11 languages, with every status shown in colour and in text, so colourblind users can read it.",
+        "Iteration from version 1.0, which still had classification errors, to version 1.1, with 100% correct classification from that version on.",
+        "Now running at 6 sites covering over 10,000 associates and about 65 trainers, with 10,912 coachings classified in weeks 31 to 43 by 162 users."
+      ]
     },
     "cs5": {
       "title": "100+ new hires: a ramp-up tracked to day 90, adopted globally",
@@ -669,7 +728,19 @@
         }
       ],
       "code": "Case 05 · Global Onboarding & Learning",
-      "dir_metric": "83.5% → 89% · 230+ hires"
+      "dir_metric": "83.5% → 89% · 230+ hires",
+      "pm": [
+        "Assess: the global tracking deck stopped at 45 days, mixed feedback from different sites and had no benchmarks, and it arrived just before the review meeting with no time to analyse it.",
+        "Plan and align: senior leadership approval obtained first, then the redesign carried out with the trainers, and the send moved to Monday, before the review meeting.",
+        "Execute: inside the team, a dive deep group with 5 ownership roles ran weekly case reviews and 3-tier coaching, with an automatic email on controllable misses. Team members owned their areas under central coordination.",
+        "Monitor: tracking extended to day 90 with a site view against a historical benchmark, so every batch could be followed with the same standard."
+      ],
+      "creation": [
+        "Redesign of the new-hire tracking deck: tracking extended from 45 to 90 days, with benchmarks for each stage of the ramp-up.",
+        "A site view against a historical benchmark and a shared feedback template, so feedback from different sites could finally be compared.",
+        "A dive deep model with ownership roles for weekly case reviews and 3-tier coaching, later extended across the organisation to 12 ownership roles and 1 coordinator.",
+        "Now used to track 100% of new-hire batches worldwide."
+      ]
     },
     "cs6": {
       "title": "From a team of 30 to 10 promotions in a year",
@@ -751,10 +822,22 @@
         }
       ],
       "code": "Case 06 · People Leadership & Talent",
-      "dir_metric": "3.5 → 4.7/5 · 10 promotions"
+      "dir_metric": "3.5 → 4.7/5 · 10 promotions",
+      "pm": [
+        "Assess: a remote team growing from 15 to 30 people meant less one-to-one time and a real risk of impersonal relationships, with job satisfaction at 3.5 out of 5.",
+        "Plan and align: 16 associates took 8 ownership roles matched to their career goals, so the team could run itself. Each role sent a monthly one-pager, and roles were reshuffled every quarter.",
+        "Execute: weekly mock-interview slots, 2 hours a week for 6 months, open to the whole team. All 10 people later promoted attended.",
+        "Monitor: monthly one-pagers from each ownership role kept progress visible without adding meetings, and satisfaction was tracked until manager satisfaction reached 5 out of 5."
+      ],
+      "creation": [
+        "Design of an onboarding structure built with the team: 130+ new hires onboarded and 100+ structured interviews run, with new hires first joining the team and moving on when ready after a minimum of 90 days.",
+        "Creation of the new-hire mentor role from scratch, with its tasks, standard procedures, goals and requirements. The coordinator practised the supervisor role as mentor, following a role guide written for it.",
+        "The mentor role and onboarding structure became the department's national standard.",
+        "Result inside the team: 10 promotions in one year, onboarding accuracy up 8% and handling time down 12%, with 91% probation success among the people hired."
+      ]
     },
     "cs7": {
-      "title": "Unblocking 100+ brand owners without waiting for the fix",
+      "title": "Reopen rate from 100% to 7.3%: unblocking 100+ brand owners",
       "summary": "A broken role assignment, proven with a test user and data: reopen rate from 100% to 7.3%, and 300+ cases resolved in 5 weeks.",
       "situation": [
         "In 2022 I managed the only team skilled in brand support at the time.",
@@ -835,7 +918,19 @@
         }
       ],
       "code": "Case 07 · Operations & Root Cause",
-      "dir_metric": "100% → 7.3% reopen"
+      "dir_metric": "100% → 7.3% reopen",
+      "pm": [
+        "Assess: the failure was proven with a test user and queue data. After the required e-learning, the brand role was still never assigned, and the data showed the failure was EMEA-wide, not one brand's problem.",
+        "Plan and align: the evidence went to the global Program Manager and the brand's vendor manager. The technical fix needed about 6 weeks, so a dedicated ticket route for manual role assignment was proposed and accepted instead of leaving customers waiting.",
+        "Execute: 4 training sessions upskilled 22 more associates on the new route, so 30 people in total could handle brand role assignments. The team executed in its own area under central coordination.",
+        "Monitor: 300+ cases resolved in 5 weeks and 100+ brand owners unblocked while the permanent technical fix was completed at the end of 2022."
+      ],
+      "creation": [
+        "Root cause identified by replicating the whole process with a test user: certificate issued, role still missing, because the role assignment step was never triggered and a manual grant needed Program Manager approval.",
+        "Design of a dedicated ticket route for manual role assignment, so cases could be resolved while the technical fix was built.",
+        "A Wiki created for brand-related processes, so the procedure finally helped instead of blocking people.",
+        "Capacity to handle brand role assignments rose 275%, from 8 fully skilled associates to 30, and controllable transfers fell 22% in 8 weeks after the Wiki launch."
+      ]
     },
     "cs8": {
       "title": "Peak XT Bridge: a refresher-only plan instead of 51 new cross-trainings",
@@ -889,7 +984,18 @@
         }
       ],
       "code": "Case 08 · Capacity Planning & Analytics",
-      "dir_metric": "51 XTs avoided · ~1,000 h"
+      "dir_metric": "51 XTs avoided · ~1,000 h",
+      "pm": [
+        "Assess: Peak planning needed one clear answer on cross-training capacity, inbound and outbound, by process and by person, across 30 shifts. The gap analysis was spread across 4 datasets with no single view.",
+        "Plan and align: the analysis was shared with the Operations Manager, so the decision between new cross-trainings and refreshers was based on the same gap data.",
+        "Execute: the Operations Manager chose a refresher-only plan, owned and executed by Operations in its own area.",
+        "Monitor: the gap shown at person level, not only as a site total, so action could target the exact shifts and processes needing coverage."
+      ],
+      "creation": [
+        "Design of an automated capacity gap analysis crossing 4 datasets at inbound and outbound, process and person level.",
+        "Analysis run for outbound 59 headcount and inbound 121.8 headcount across 30 shifts, showing the real gap in headcount and shifts in one view.",
+        "The output made the refresher-only option visible and defensible: 51 new cross-trainings and about 1,000 training hours avoided."
+      ]
     }
   },
   "about": {
@@ -972,7 +1078,7 @@
     "h_languages": "Languages",
     "summary": "Operations and people manager with 7+ years at Amazon. Leadership of B2B support teams of 15-45 people for EMEA selling partners; Learning Manager I since January 2026, leading a team of 5 trainers for 500+ associates in Castellón de la Plana. Design and rollout of 4 internal tools now in production across 10 Spanish fulfillment centers. Native Spanish and Italian, full professional English (C1).",
     "selected": [
-      "Designed and rolled out an instructor compliance platform, now used by 95 users across 10 sites in Spain, supporting a 95% instructor compliance target. Admin time per trainer fell from 3 to 7 hours to 1 to 2 hours a week, and user satisfaction rose from 3.8 to 4.4 out of 5.",
+      "Designed and rolled out an instructor compliance platform, now used by 95 users across 10 sites in Spain, achieving 95% instructor compliance. Admin time per trainer fell from 3 to 7 hours to 1 to 2 hours a week, and user satisfaction rose from 3.8 to 4.4 out of 5.",
       "Turned the site's L&D scorecard around after a sharp one-month drop: back into the European top 10 within one month, and #1 in Europe for training quality for six consecutive months.",
       "Only first-line manager in the senior worldwide lead team of a global quality pilot: designed the Correct Outcome, Issue Resolution and Communication Proficiency attributes and wrote the audit form code, defined a 3-tier audit mechanism with quality managers, introduced the pilot in 4 training sessions and selected 52 supervisors plus 52 in a mirror group, 104 in total; negative response rate from above 65% to under 54% in 8 weeks, against a target of under 55%, outcome accuracy from 78.92% to 86.92%.",
       "Scaled a coaching classification tool from a one-site pilot to 6 sites in Spain, covering over 10,000 associates and about 65 trainers: 10,912 coachings classified in weeks 31 to 43, 83% adoption in the pilot phase and 96% at VLC1, cutting classification errors from about 25% to under 1%.",

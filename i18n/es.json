@@ -117,7 +117,7 @@
       },
       {
         "title": "Mejora continua",
-        "text": "Con la IA como compañera de programación construí 4 herramientas que hoy están en producción en 10 centros de España, sin equipo de desarrollo."
+        "text": "Con la IA como compañera de programación construí 4 herramientas que hoy están en producción en 10 centros de España."
       },
       {
         "title": "Los retos son oportunidades",
@@ -182,12 +182,14 @@
     "responsibility": "Mi Responsabilidad y Enfoque",
     "standalone_page": "Página individual →",
     "prev_label": "Anterior:",
-    "next_label": "Siguiente:"
+    "next_label": "Siguiente:",
+    "part1": "Parte 1 — Gestión de proyecto: el workflow",
+    "part2": "Parte 2 — Creación e implementación de la idea"
   },
   "cs": {
     "cs1": {
-      "title": "Un portal nacional de formación, construido sin equipo de desarrollo",
-      "summary": "Construido yo solo con Claude Opus 5.0: la gestión administrativa pasó de 3 a 7 horas a 1 a 2 horas por formador y semana, en 10 centros, con 95 usuarios.",
+      "title": "Cumplimiento de instructores al 95% en 10 centros en España",
+      "summary": "Cumplimiento de instructores al 95% con excepciones manuales, y administración reducida de 3 a 7 horas a 1 a 2 horas por formador a la semana, en 10 centros con 95 usuarios.",
       "situation": [
         "Los formadores y los managers locales de la red de centros logísticos de Amazon en España gestionaban unas 20 tareas recurrentes con procesos y fuentes de datos distintos. La dirección no tenía una visión nacional. Hoy el Hub lo usan 95 usuarios en 10 centros de España."
       ],
@@ -199,14 +201,14 @@
         "No había una forma coherente de supervisar la calidad, el rendimiento y las horas de los formadores en todos los centros. La elegibilidad de los instructores se comprobaba a mano, con cuatro paneles, exportaciones CSV y seguimiento manual."
       ],
       "impact": [
-        "Diseñé y construí yo solo el portal nacional de formación, con Claude Opus 5.0 como compañero de programación, desde la primera idea hasta el despliegue. En el despliegue solo tuve testers.",
+        "Diseño y construcción del portal nacional de formación con desarrollo asistido por IA (Claude Opus 5.0), desde la primera idea hasta el despliegue, con testers apoyando el despliegue.",
         "De la primera versión a la 3.5.9, con más de 190 actualizaciones incrementales guiadas por el feedback de los formadores. Cruza calidad, productividad y horas de instrucción de los últimos 180 días: 1 incumplimiento es un aviso, 2 o 3 exigen acción, con una duración máxima de 12 semanas.",
         "Un único punto de acceso: los managers locales ven su centro y la dirección ve todo el país. Un botón Quick link abre un ticket prerrellenado para el equipo de Formación y envía la solicitud en exactamente 2 clics."
       ],
       "highlights": [
         {
           "num": "95%",
-          "label": "objetivo de cumplimiento de instructores apoyado por el Hub, con excepciones del manager cuando hay un motivo concreto"
+          "label": "de cumplimiento de instructores alcanzado, con excepciones del manager cuando hay un motivo concreto"
         },
         {
           "num": "10 centros",
@@ -295,10 +297,22 @@
         ]
       },
       "code": "Caso 01 · Innovación Digital y L&D",
-      "dir_metric": "3–7 h → 1–2 h/sem · 10 centros"
+      "dir_metric": "3–7 h → 1–2 h/sem · 10 centros",
+      "pm": [
+        "Evaluación: el proyecto llegó ya definido desde los senior managers de Learning, con umbrales de calidad y rendimiento fijados a nivel central y una única regla previa, 10 horas de docencia en 180 días. Antes de cualquier lanzamiento había que mapear la realidad local de cada centro.",
+        "Planificación: una secuencia de entrega de 30 días, con diseño y alineación en mayo y junio, una sesión con managers con vídeo y simulación en la primera semana de julio, un vídeo para formadores en la segunda semana, un examen para seguir comprensión y finalización en la tercera, y una revisión para empujar a quien faltaba en la cuarta. Lanzamiento oficial el día 31, el 1 de agosto.",
+        "Alineación y ejecución: alineación nacional con los managers locales de 10 centros. Los equipos locales ejecutaron en sus áreas y cumplieron sus plazos bajo coordinación central; la intervención directa se mantuvo en la entrega de formación y la comunicación.",
+        "Seguimiento: flash semanal, dashboard, soporte por tickets dentro de la herramienta y una guía offline compartida a nivel nacional con los formadores, para que adopción y excepciones siguieran visibles tras el lanzamiento."
+      ],
+      "creation": [
+        "Diseño de una plataforma nacional de cumplimiento de instructores que cruza calidad, productividad y horas de docencia de los últimos 180 días, con umbrales de al menos 95% de calidad, al menos 95% de rendimiento y al menos 10 horas de docencia.",
+        "Lógica de elegibilidad visible y accionable: 1 fallo es un aviso, 2 o 3 fallos significan acción requerida, con acciones como retirar derechos, eximir o un plan de acción, máximo 12 semanas, todo con registro temporal. Las excepciones del manager siguen siendo posibles cuando hay una razón específica, y los managers tienen la última palabra.",
+        "Un único punto de acceso para unas 20 tareas recurrentes: los managers locales ven su centro y los senior managers ven todo el país. Un botón de enlace rápido abre un ticket prellenado al equipo de Learning y envía la solicitud en exactamente 2 clics.",
+        "Construida e iterada con desarrollo asistido por IA, desde la primera versión hasta la versión 3.5.9, con más de 190 actualizaciones incrementales moldeadas por el feedback de los formadores. Hoy la usan 95 usuarios en 10 centros en España."
+      ]
     },
     "cs2": {
-      "title": "Un piloto global de calidad, con la mirada de primera línea",
+      "title": "Respuestas negativas de más del 65% a menos del 54% en 8 semanas",
       "summary": "El único manager de primera línea en un equipo líder mundial: las respuestas negativas pasaron de más del 65% a menos del 54% en 8 semanas, con un objetivo de menos del 55%.",
       "situation": [
         "Reducir las respuestas negativas de los vendedores se convirtió en la prioridad del negocio.",
@@ -389,7 +403,19 @@
         }
       ],
       "code": "Caso 02 · Programa Global y Calidad",
-      "dir_metric": ">65% → <54% resp. neg."
+      "dir_metric": ">65% → <54% resp. neg.",
+      "pm": [
+        "Evaluación: el piloto llegó ya definido, con alcance y objetivo fijados a nivel central. El trabajo era traducirlo al territorio: los supervisores dudaban de que el objetivo fuera realista y temían más carga de trabajo.",
+        "Planificación: un plan de 90 días, 4 semanas de preparación y 8 de piloto, con 52 supervisores en el grupo piloto y 52 en un grupo espejo, 104 en total, en cuatro husos horarios.",
+        "Alineación y ejecución: presentación en 4 sesiones regionales de formación, con los managers locales formando a los expertos de sus equipos. Los equipos locales ejecutaron en sus áreas bajo coordinación central; la intervención directa se mantuvo en la entrega de formación y la comunicación.",
+        "Seguimiento: 2 office hours por semana cubriendo todos los husos horarios, una ruta de tickets para incidencias, controles semanales de finalización y flash regulares durante el piloto de 6 semanas."
+      ],
+      "creation": [
+        "Diseño de los tres atributos de evaluación para juzgar una interacción con un vendedor: Correct Outcome, Issue Resolution y Communication Proficiency. Antes no existían atributos compartidos.",
+        "Formulario de auditoría programado con apoyo del equipo de desarrollo, para registrar las evaluaciones de forma estándar entre países y husos horarios.",
+        "Un mecanismo de auditoría en 3 niveles definido con los managers de calidad para fijar la urgencia del coaching, con delegación de auditorías a expertos como principal mitigación de la carga de los supervisores.",
+        "El marco de evaluación se convirtió después en el estándar global de calidad, y el mecanismo de auditoría por niveles se adoptó más allá del piloto."
+      ]
     },
     "cs3": {
       "title": "Un planificador de formación: de más de 10 minutos a menos de 1 por decisión",
@@ -484,20 +510,32 @@
         ]
       },
       "code": "Caso 03 · Planificación de Plantilla y L&D",
-      "dir_metric": "10+ min → <1 min · 8 turnos"
+      "dir_metric": "10+ min → <1 min · 8 turnos",
+      "pm": [
+        "Evaluación: cerca del 50% de la formación solicitada o planificada se cancelaba antes de impartirse, porque volumen operativo, cobertura y disponibilidad de instructores no se cruzaban bien en la planificación.",
+        "Planificación: 30 días de preparación y diseño con IT, y después 30 días de prueba en Learning en paralelo con el método antiguo, para que nada dependiera de una herramienta sin probar.",
+        "Alineación y ejecución: desde el día 61 el planificador estuvo activo para todos los departamentos, con sesiones de onboarding según las necesidades de cada departamento, una demostración práctica y un FAQ. Los departamentos ejecutaron en sus áreas bajo coordinación central; la intervención directa se mantuvo en la entrega de formación y la comunicación.",
+        "Seguimiento: office hour semanal, tickets dentro de la aplicación para errores y feedback, FAQ actualizado con preguntas reales y flash semanal. El día 91, revisión de resultados y traspaso a los puntos de contacto locales."
+      ],
+      "creation": [
+        "Diseño de un planificador de preparación de personal que sustituyó las hojas de cálculo en 8 turnos, cruzando el horario de todo el centro, asistencia, plantilla activa en tiempo real, matriz de habilidades y certificaciones, volúmenes esperados y productividad histórica.",
+        "Lógica de cobertura que calcula brechas de productividad y cobertura y las necesidades resultantes de formación o contratación, por proceso y turno, en vistas de calendario diario y semanal con controles de conflicto.",
+        "Solicitudes de formación mediante un enlace rápido desde Operaciones, o planificadas directamente por los formadores, con estado seguido como pendiente, planificada, ejecutada, cancelada o reprogramada.",
+        "Construido e iterado en 8 versiones mayores y más de 80 actualizaciones menores, incluyendo una vista de planificación de instructores, un mensaje automático para operaciones y un informe semanal de competencia. Hoy es el recurso oficial de planificación del centro, con 27 usuarios."
+      ]
     },
     "cs4": {
-      "title": "Datos de coaching fiables: de 1 error de cada 4 a menos del 1%",
-      "summary": "Una herramienta de clasificación del coaching en 11 idiomas: los errores pasaron de alrededor del 25% a menos del 1%, hoy en 6 centros con más de 10.000 asociados, con un 83% de adopción en la fase piloto.",
+      "title": "Datos de coaching fiables: del 30% de sesiones perdidas a cero",
+      "summary": "Cerca del 30% de las sesiones de coaching nunca se registraba. Tras el despliegue: registro al 100%, cero sesiones perdidas, y errores de clasificación de cerca del 25% a menos del 1%, en 6 centros que cubren más de 10.000 personas.",
       "situation": [
-        "En mi centro, los coachings se registraban como texto libre. Los managers no podían saber con seguridad qué coaching era de calidad y cuál de rendimiento."
+        "Las sesiones de coaching se registraban en texto libre. Cerca del 30% de las sesiones nunca se registraba, perdidas antes de poder contarse. De las sesiones registradas, los managers no podían distinguir con fiabilidad qué coaching era de calidad y cuál de rendimiento."
       ],
       "start": {
-        "num": "~25%",
-        "label": "de los coachings en la categoría equivocada, aproximadamente 1 de cada 4"
+        "num": "~30%",
+        "label": "de las sesiones de coaching nunca se registraba"
       },
       "challenge": [
-        "Las categorías equivocadas hacían poco fiable cualquier informe de coaching."
+        "Datos incompletos y poco fiables a la vez: sesiones ausentes por completo y cerca de 1 de cada 4 sesiones registradas en la categoría equivocada, así que cada informe de coaching era poco fiable."
       ],
       "impact": [
         "Construí una herramienta de clasificación del coaching, con Claude Opus 5.0 como compañero de programación. Usa un script y un marco con 28 subcategorías, para registrar y clasificar el coaching de forma estándar.",
@@ -506,8 +544,12 @@
       ],
       "highlights": [
         {
+          "num": "100%",
+          "label": "registro, cero sesiones perdidas"
+        },
+        {
           "num": "83%",
-          "label": "de adopción en la fase piloto de 6 semanas, 96% en el centro piloto VLC1, y después adopción completa"
+          "label": "de adopción en la primera ronda de 8 semanas, 96% en el centro piloto VLC1, y después adopción completa"
         },
         {
           "num": "10.912",
@@ -515,6 +557,11 @@
         }
       ],
       "bars": [
+        {
+          "label": "Sesiones de coaching nunca registradas",
+          "from_t": "~30%",
+          "to_t": "0%"
+        },
         {
           "label": "Coachings en la categoría equivocada",
           "from_t": "~25%",
@@ -582,7 +629,19 @@
         ]
       },
       "code": "Caso 04 · Innovación Digital y Calidad del Dato",
-      "dir_metric": "~25% → <1% · 10.912 registros"
+      "dir_metric": "~30% perdidas → 0 · 10.912 registros",
+      "pm": [
+        "Evaluación: primero se midió el punto de partida. Cerca del 30% de las sesiones de coaching nunca se registraba, y de las registradas, cerca de 1 de cada 4 estaba en la categoría equivocada.",
+        "Planificación: entrega por oleadas. Un piloto en un centro, después cuatro centros a la vez en 30 días, y una segunda oleada para el centro que puso resistencia por carga de trabajo, lanzada junto con un sexto centro.",
+        "Alineación y ejecución: una sesión de formación por centro, grabada para quien no pudiera asistir, con firma obligatoria para seguir la finalización y un onboarding de 30 días por centro. Los equipos locales ejecutaron en sus áreas y cumplieron sus plazos bajo coordinación central; la intervención directa se mantuvo en la entrega de formación y la comunicación. El centro con resistencia no fue forzado: se sumó en la segunda oleada, en noviembre.",
+        "Seguimiento: flash semanal y mensual con un dashboard actualizado cada 24 horas, tickets dentro de la herramienta para feedback e incidencias, y un FAQ mantenido con preguntas reales."
+      ],
+      "creation": [
+        "Diseño de un marco estándar de clasificación que sustituyó el texto libre: 6 razones principales y 28 subcategorías, para registrar y clasificar el coaching igual en cada centro y que la opción correcta sea la fácil.",
+        "Interfaz en 11 idiomas, con cada estado mostrado en color y en texto, para que las personas daltónicas puedan leerlo.",
+        "Iteración desde la versión 1.0, que aún tenía errores de clasificación, hasta la versión 1.1, con clasificación correcta al 100% desde esa versión.",
+        "Hoy funciona en 6 centros que cubren más de 10.000 personas y unos 65 formadores, con 10.912 coachings clasificados en las semanas 31 a 43 por 162 usuarios."
+      ]
     },
     "cs5": {
       "title": "Más de 100 nuevas incorporaciones: seguimiento hasta el día 90, adoptado a nivel global",
@@ -669,7 +728,19 @@
         }
       ],
       "code": "Caso 05 · Onboarding Global y Formación",
-      "dir_metric": "83,5% → 89% · 230+ altas"
+      "dir_metric": "83,5% → 89% · 230+ altas",
+      "pm": [
+        "Evaluación: el deck global de seguimiento se detenía a los 45 días, mezclaba feedback de distintos centros, no tenía referencias comparativas y llegaba justo antes de la reunión de revisión, sin tiempo para analizarlo.",
+        "Planificación y alineación: primero la aprobación de la dirección senior, después el rediseño realizado con los formadores, y el envío movido al lunes, antes de la reunión de revisión.",
+        "Ejecución: dentro del equipo, un grupo dive deep con 5 roles de ownership realizó revisiones semanales de casos y coaching en 3 niveles, con un correo automático en los fallos controlables. Cada miembro era dueño de su área bajo coordinación central.",
+        "Seguimiento: seguimiento extendido a 90 días con una vista por centro frente a una referencia histórica, para seguir cada tanda con el mismo estándar."
+      ],
+      "creation": [
+        "Rediseño del deck de seguimiento de nuevas incorporaciones: seguimiento extendido de 45 a 90 días, con referencias para cada etapa de la rampa.",
+        "Una vista por centro frente a una referencia histórica y una plantilla compartida de feedback, para poder comparar por fin el feedback de distintos centros.",
+        "Un modelo dive deep con roles de ownership para revisiones semanales de casos y coaching en 3 niveles, extendido después a toda la organización con 12 roles de ownership y 1 coordinador.",
+        "Hoy se usa para seguir el 100% de las tandas de nuevas incorporaciones en todo el mundo."
+      ]
     },
     "cs6": {
       "title": "De un equipo de 30 a 10 promociones en un año",
@@ -751,10 +822,22 @@
         }
       ],
       "code": "Caso 06 · Liderazgo de Personas y Talento",
-      "dir_metric": "3,5 → 4,7/5 · 10 promociones"
+      "dir_metric": "3,5 → 4,7/5 · 10 promociones",
+      "pm": [
+        "Evaluación: un equipo remoto que crecía de 15 a 30 personas significaba menos tiempo individual y un riesgo real de relaciones impersonales, con la satisfacción del equipo en 3,5 sobre 5.",
+        "Planificación y alineación: 16 personas asumieron 8 roles de ownership según sus objetivos de carrera, para que el equipo funcionara por sí mismo. Cada rol enviaba un one-pager mensual y los roles se rotaban cada trimestre.",
+        "Ejecución: sesiones semanales de simulación de entrevistas, 2 horas por semana durante 6 meses, abiertas a todo el equipo. Asistieron las 10 personas luego promocionadas.",
+        "Seguimiento: los one-pagers mensuales de cada rol de ownership mantuvieron el progreso visible sin añadir reuniones, y la satisfacción se siguió hasta que la satisfacción con el manager llegó a 5 sobre 5."
+      ],
+      "creation": [
+        "Diseño de una estructura de onboarding construida con el equipo: más de 130 nuevas incorporaciones y más de 100 entrevistas estructuradas, con las nuevas incorporaciones uniéndose primero al equipo y pasando a su destino cuando estaban listas, tras un mínimo de 90 días.",
+        "Creación desde cero del rol de mentor de nuevas incorporaciones, con sus tareas, procedimientos estándar, objetivos y requisitos. La coordinadora practicó el rol de supervisora como mentora, siguiendo una guía del rol escrita para ello.",
+        "El rol de mentor y la estructura de onboarding se convirtieron en el estándar nacional del departamento.",
+        "Resultado dentro del equipo: 10 promociones en un año, precisión del onboarding un 8% mayor y tiempo de gestión un 12% menor, con un 91% de éxito en el periodo de prueba de las personas contratadas."
+      ]
     },
     "cs7": {
-      "title": "Desbloquear a más de 100 titulares de marca sin esperar al arreglo",
+      "title": "Reaperturas del 100% al 7,3%: desbloqueo de más de 100 propietarios de marca",
       "summary": "Una asignación de roles que fallaba, demostrada con un usuario de prueba y con datos: tasa de reapertura del 100% al 7,3%, y más de 300 casos resueltos en 5 semanas.",
       "situation": [
         "En 2022 dirigía el único equipo especializado en soporte de marcas en ese momento.",
@@ -835,7 +918,19 @@
         }
       ],
       "code": "Caso 07 · Operaciones y Causa Raíz",
-      "dir_metric": "100% → 7,3% reaperturas"
+      "dir_metric": "100% → 7,3% reaperturas",
+      "pm": [
+        "Evaluación: el fallo se demostró con un usuario de prueba y datos de la cola. Tras completar la formación online requerida, el rol de marca nunca se asignaba, y los datos mostraron que el fallo era de toda EMEA, no de una sola marca.",
+        "Planificación y alineación: la evidencia llegó al Program Manager global y al vendor manager de la marca. La solución técnica necesitaba unas 6 semanas, así que se propuso y aceptó una ruta de tickets dedicada para la asignación manual de roles, en lugar de dejar esperando a los clientes.",
+        "Ejecución: 4 sesiones de formación capacitaron a 22 personas más en la nueva ruta, para que 30 personas en total pudieran gestionar asignaciones de rol de marca. El equipo ejecutó en su área bajo coordinación central.",
+        "Seguimiento: más de 300 casos resueltos en 5 semanas y más de 100 propietarios de marca desbloqueados mientras se completaba la solución técnica permanente a finales de 2022."
+      ],
+      "creation": [
+        "Causa raíz identificada replicando todo el proceso con un usuario de prueba: certificado emitido, rol aún ausente, porque el paso de asignación de rol nunca se activaba y una concesión manual necesitaba aprobación del Program Manager.",
+        "Diseño de una ruta de tickets dedicada para la asignación manual de roles, para resolver casos mientras se construía la solución técnica.",
+        "Una Wiki creada para los procesos relacionados con marcas, para que el procedimiento por fin ayudara en lugar de bloquear.",
+        "La capacidad para gestionar asignaciones de rol de marca subió un 275%, de 8 personas plenamente capacitadas a 30, y las transferencias controlables cayeron un 22% en 8 semanas tras el lanzamiento de la Wiki."
+      ]
     },
     "cs8": {
       "title": "Peak XT Bridge: un plan solo de refrescos en lugar de 51 nuevas formaciones cruzadas",
@@ -889,7 +984,18 @@
         }
       ],
       "code": "Caso 08 · Planificación de Capacidad y Analítica",
-      "dir_metric": "51 XT evitadas · ~1.000 h"
+      "dir_metric": "51 XT evitadas · ~1.000 h",
+      "pm": [
+        "Evaluación: la planificación de Peak necesitaba una respuesta clara sobre la capacidad de cross-training, inbound y outbound, por proceso y por persona, en 30 turnos. El análisis de brechas estaba repartido en 4 conjuntos de datos sin una vista única.",
+        "Planificación y alineación: el análisis se compartió con el Operations Manager, para que la decisión entre nuevos cross-trainings y refrescos se basara en los mismos datos de brecha.",
+        "Ejecución: el Operations Manager eligió un plan solo de refrescos, propiedad de Operaciones y ejecutado en su área.",
+        "Seguimiento: la brecha mostrada a nivel de persona, no solo como total del centro, para actuar sobre los turnos y procesos exactos que necesitaban cobertura."
+      ],
+      "creation": [
+        "Diseño de un análisis automatizado de brechas de capacidad que cruza 4 conjuntos de datos a nivel inbound y outbound, proceso y persona.",
+        "Análisis realizado para outbound 59 personas e inbound 121,8 personas en 30 turnos, mostrando la brecha real en plantilla y turnos en una sola vista.",
+        "El resultado hizo visible y defendible la opción de solo refrescos: 51 nuevos cross-trainings y unas 1.000 horas de formación evitadas."
+      ]
     }
   },
   "about": {
@@ -972,7 +1078,7 @@
     "h_languages": "Idiomas",
     "summary": "Manager de operaciones y personas con más de 7 años en Amazon. Liderazgo de equipos de soporte B2B de 15 a 45 personas para vendedores de EMEA; Learning Manager I desde enero de 2026, con un equipo de 5 formadores para más de 500 asociados en Castellón de la Plana. Diseño e implantación de 4 herramientas internas hoy en producción en 10 centros logísticos de España. Español e italiano nativos, inglés profesional completo (C1).",
     "selected": [
-      "Diseño e implantación de una plataforma de cumplimiento de instructores, hoy usada por 95 usuarios en 10 centros de España, en apoyo de un objetivo del 95% de cumplimiento de instructores. La gestión administrativa bajó de 3 a 7 horas a 1 a 2 horas por formador y semana, y la satisfacción de los usuarios subió de 3,8 a 4,4 sobre 5.",
+      "Diseño e implantación de una plataforma de cumplimiento de instructores, hoy usada por 95 usuarios en 10 centros de España, con un 95% de cumplimiento de instructores alcanzado. La gestión administrativa bajó de 3 a 7 horas a 1 a 2 horas por formador y semana, y la satisfacción de los usuarios subió de 3,8 a 4,4 sobre 5.",
       "Recuperación del scorecard de L&D del centro tras una fuerte caída en un mes: de vuelta al top 10 europeo en un mes, y número 1 de Europa en calidad de la formación durante seis meses seguidos.",
       "Único manager de primera línea en el equipo líder mundial de perfil sénior de un piloto global de calidad: diseño de los atributos Correct Outcome, Issue Resolution y Communication Proficiency y escribí el código del formulario de auditoría, definí un mecanismo de auditoría en 3 niveles con los responsables de calidad, presenté el piloto en 4 sesiones de formación y seleccioné a 52 supervisores más 52 de un grupo espejo, 104 en total; respuestas negativas de más del 65% a menos del 54% en 8 semanas, con un objetivo de menos del 55%, precisión del resultado del 78,92% al 86,92%.",
       "Extensión de una herramienta de clasificación del coaching de un piloto en un centro a 6 centros en España, con más de 10.000 asociados y unos 65 formadores: 10.912 coachings clasificados en las semanas 31 a 43, 83% de adopción en la fase piloto y 96% en VLC1, reduciendo el error de clasificación de alrededor del 25% a menos del 1%.",
