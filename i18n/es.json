@@ -183,13 +183,13 @@
     "standalone_page": "Página individual →",
     "prev_label": "Anterior:",
     "next_label": "Siguiente:",
-    "part1": "Parte 1 — Gestión de proyecto: el workflow",
-    "part2": "Parte 2 — Creación e implementación de la idea"
+    "design": "Diseño e implementación de la solución",
+    "pm": "Gestión de proyecto y workflow"
   },
   "cs": {
     "cs1": {
       "title": "Cumplimiento de instructores al 95% en 10 centros en España",
-      "summary": "Cumplimiento de instructores al 95% con excepciones manuales, y administración reducida de 3 a 7 horas a 1 a 2 horas por formador a la semana, en 10 centros con 95 usuarios.",
+      "summary": "Cumplimiento de instructores al 95% con excepciones manuales, y administración reducida de 3 a 7 horas a 1 a 2 horas por formador a la semana, en 10 centros con 95 usuarios. Desplegado a nivel nacional con un plan de entrega de 30 días, alineación con managers locales y seguimiento semanal.",
       "situation": [
         "Los formadores y los managers locales de la red de centros logísticos de Amazon en España gestionaban unas 20 tareas recurrentes con procesos y fuentes de datos distintos. La dirección no tenía una visión nacional. Hoy el Hub lo usan 95 usuarios en 10 centros de España."
       ],
@@ -313,7 +313,7 @@
     },
     "cs2": {
       "title": "Respuestas negativas de más del 65% a menos del 54% en 8 semanas",
-      "summary": "El único manager de primera línea en un equipo líder mundial: las respuestas negativas pasaron de más del 65% a menos del 54% en 8 semanas, con un objetivo de menos del 55%.",
+      "summary": "El único manager de primera línea en un equipo líder mundial: las respuestas negativas pasaron de más del 65% a menos del 54% en 8 semanas, con un objetivo de menos del 55%. Ejecutado con un plan de 90 días en cuatro husos horarios, con formación regional, office hours y seguimiento semanal.",
       "situation": [
         "Reducir las respuestas negativas de los vendedores se convirtió en la prioridad del negocio.",
         "Se anunció un piloto mundial en una mesa redonda y los supervisores se resistieron, preocupados por la carga de trabajo. Compartí el punto de vista de operaciones con el líder sénior que lo impulsaba y me invitó a unirme al equipo que lo dirigía."
@@ -419,7 +419,7 @@
     },
     "cs3": {
       "title": "Un planificador de formación: de más de 10 minutos a menos de 1 por decisión",
-      "summary": "Las hojas de cálculo sustituidas por un planificador de preparación en 8 turnos, con 27 usuarios, hoy el recurso oficial de planificación del centro.",
+      "summary": "Las hojas de cálculo sustituidas por un planificador de preparación en 8 turnos, con 27 usuarios, hoy el recurso oficial de planificación del centro. Introducido con una prueba por fases, onboarding departamento a departamento y seguimiento semanal.",
       "situation": [
         "En mi centro, la planificación de los formadores y la cobertura de formación cruzada estaban en hojas de cálculo, en 8 turnos. La herramienta cruza el horario de todo el centro, la asistencia, la plantilla activa en tiempo real, la matriz de habilidades, los volúmenes previstos, la productividad histórica y la rotación de formadores."
       ],
@@ -526,7 +526,7 @@
     },
     "cs4": {
       "title": "Datos de coaching fiables: del 30% de sesiones perdidas a cero",
-      "summary": "Cerca del 30% de las sesiones de coaching nunca se registraba. Tras el despliegue: registro al 100%, cero sesiones perdidas, y errores de clasificación de cerca del 25% a menos del 1%, en 6 centros que cubren más de 10.000 personas.",
+      "summary": "Cerca del 30% de las sesiones de coaching nunca se registraba. Tras el despliegue: registro al 100%, cero sesiones perdidas, y errores de clasificación de cerca del 25% a menos del 1%, en 6 centros que cubren más de 10.000 personas. Desplegado por oleadas, con alineación de stakeholders en cada centro y seguimiento semanal.",
       "situation": [
         "Las sesiones de coaching se registraban en texto libre. Cerca del 30% de las sesiones nunca se registraba, perdidas antes de poder contarse. De las sesiones registradas, los managers no podían distinguir con fiabilidad qué coaching era de calidad y cuál de rendimiento."
       ],
@@ -539,7 +539,7 @@
       ],
       "impact": [
         "Construí una herramienta de clasificación del coaching, con Claude Opus 5.0 como compañero de programación. Usa un script y un marco con 28 subcategorías, para registrar y clasificar el coaching de forma estándar.",
-        "Hice un piloto en un centro y después la extendí: 5 centros en el piloto, 6 ahora, VLC1, MAD9, SVQ1, MAD4, MAD7 y OVD1, con más de 10.000 asociados y unos 65 formadores. MAD9 y VLC1 son centros pequeños, unos 300 empleados y 5 formadores cada uno.",
+        "Hice un piloto en un centro y después la extendí: 5 centros en el piloto, 6 ahora, con más de 10.000 asociados y unos 65 formadores. Dos de ellos son centros pequeños, unos 300 empleados y 5 formadores cada uno.",
         "La interfaz funciona en 11 idiomas, y cada estado se muestra en color y en texto, para que las personas daltónicas puedan leerlo."
       ],
       "highlights": [
@@ -549,7 +549,7 @@
         },
         {
           "num": "83%",
-          "label": "de adopción en la primera ronda de 8 semanas, 96% en el centro piloto VLC1, y después adopción completa"
+          "label": "de adopción en la primera ronda de 8 semanas, 96% en el centro piloto, y después adopción completa"
         },
         {
           "num": "10.912",
@@ -591,7 +591,7 @@
         {
           "from": "",
           "to": "83%",
-          "label": "de adopción en la fase piloto, 96% en VLC1"
+          "label": "de adopción en la primera ronda de 8 semanas, 96% en el centro piloto"
         }
       ],
       "diagram": {
@@ -645,7 +645,7 @@
     },
     "cs5": {
       "title": "Más de 100 nuevas incorporaciones: seguimiento hasta el día 90, adoptado a nivel global",
-      "summary": "Seguir a las nuevas incorporaciones hasta el día 90 en lugar del 45: la precisión en las auditorías de calidad pasó del 83,5% al 89%, y hoy se usa con todas las promociones de nuevas incorporaciones del mundo.",
+      "summary": "Seguir a las nuevas incorporaciones hasta el día 90 en lugar del 45: la precisión en las auditorías de calidad pasó del 83,5% al 89%, y hoy se usa con todas las promociones de nuevas incorporaciones del mundo. Adoptado a nivel global tras la alineación con la dirección senior, el codiseño con formadores y el seguimiento semanal de casos.",
       "situation": [
         "En 2023-2024 supervisé a todas las nuevas incorporaciones de mi departamento: más de 100 personas, en varias especialidades y marketplaces.",
         "La presentación global con la que se les hacía seguimiento terminaba a los 45 días, mezclaba el feedback de distintos centros y no tenía referencias."
@@ -744,7 +744,7 @@
     },
     "cs6": {
       "title": "De un equipo de 30 a 10 promociones en un año",
-      "summary": "Roles de responsabilidad para un equipo remoto de 30 personas: satisfacción laboral de 3,5 a 4,7, satisfacción con el manager de 5/5 en el segundo trimestre de 2022 y 10 promociones en 2023.",
+      "summary": "Roles de responsabilidad para un equipo remoto de 30 personas: satisfacción laboral de 3,5 a 4,7, satisfacción con el manager de 5/5 en el segundo trimestre de 2022 y 10 promociones en 2023. Gestionado con roles de responsabilidad, reporting mensual y rotación trimestral de roles.",
       "situation": [
         "En 2021 mi equipo creció a 30 personas, en remoto, dentro de un piloto de equipos más grandes. En el segundo trimestre de 2022, durante el piloto para aumentar la plantilla de 15 a 30, fui uno de los 2 managers seleccionados en España y uno de los 4 en Europa."
       ],
@@ -838,7 +838,7 @@
     },
     "cs7": {
       "title": "Reaperturas del 100% al 7,3%: desbloqueo de más de 100 propietarios de marca",
-      "summary": "Una asignación de roles que fallaba, demostrada con un usuario de prueba y con datos: tasa de reapertura del 100% al 7,3%, y más de 300 casos resueltos en 5 semanas.",
+      "summary": "Una asignación de roles que fallaba, demostrada con un usuario de prueba y con datos: tasa de reapertura del 100% al 7,3%, y más de 300 casos resueltos en 5 semanas. Ejecutado alineando a los stakeholders globales en una ruta de tickets dedicada mientras se construía la solución técnica, con formación y upskilling para escalarlo.",
       "situation": [
         "En 2022 dirigía el único equipo especializado en soporte de marcas en ese momento.",
         "Una marca global del sector del entretenimiento y otros titulares de marca de EMEA escalaron el problema: tras completar el e-learning obligatorio, sus representantes seguían sin recibir el rol de marca, así que no podían gestionar listings, campañas, permisos ni imágenes de marca."
@@ -889,7 +889,7 @@
         }
       ],
       "result": [
-        "Las transferencias evitables de IIDP a Brand bajaron un 22% en 8 semanas tras la Wiki, la capacidad de gestión de Brand subió un 275% y el arreglo técnico definitivo llegó a finales de 2022."
+        "Las transferencias evitables a Brand bajaron un 22% en 8 semanas tras la Wiki, la capacidad de gestión de Brand subió un 275% y el arreglo técnico definitivo llegó a finales de 2022."
       ],
       "lesson": "Corregir la causa raíz, demostrarla con datos, implicar a las personas adecuadas y no dejar a los clientes esperando seis semanas al arreglo definitivo.",
       "different": "Enseñaría a mis asociados a levantar la mano cuando se acumulan casos parecidos. Un caso es un ticket; diez casos parecidos son un patrón que necesita una mirada de causa raíz.",
@@ -934,7 +934,7 @@
     },
     "cs8": {
       "title": "Peak XT Bridge: un plan solo de refrescos en lugar de 51 nuevas formaciones cruzadas",
-      "summary": "Análisis automatizado de la brecha de capacidad XT para el peak, para que Operaciones pudiera elegir refrescos en lugar de formar a 51 nuevos asociados con formación cruzada.",
+      "summary": "Análisis automatizado de la brecha de capacidad XT para el peak, para que Operaciones pudiera elegir refrescos en lugar de formar a 51 nuevos asociados con formación cruzada. La decisión se alineó con Operaciones sobre datos de brecha compartidos en 30 turnos.",
       "situation": [
         "La planificación del peak necesitaba una respuesta clara sobre la capacidad de formación cruzada, en inbound y outbound, por proceso y por persona. El Operations Manager tenía que decidir cómo cubrir la brecha: formar a nuevos asociados o refrescar a los ya formados."
       ],
@@ -943,13 +943,13 @@
         "label": "de capacidad de formación cruzada del peak por analizar, inbound y outbound"
       },
       "challenge": [
-        "El análisis de la brecha estaba repartido en 4 fuentes de datos de la herramienta XT, a nivel IB/OB, proceso y login.",
+        "El análisis de la brecha estaba repartido en 4 fuentes de datos de formación cruzada, a nivel de entrada/salida, proceso y persona.",
         "Sin una vista única era difícil ver la brecha real en plantilla y turnos.",
         "Era difícil elegir entre formación nueva y refrescos."
       ],
       "impact": [
-        "Construí Peak XT Bridge para automatizar el análisis de la brecha de capacidad XT del peak con las 4 fuentes de datos, a nivel IB/OB, proceso y login.",
-        "Ejecuté el análisis para OB 59 HC e IB 121,8 HC, en 30 turnos.",
+        "Construí Peak XT Bridge para automatizar el análisis de la brecha de capacidad de formación cruzada del peak con las 4 fuentes de datos, a nivel de entrada/salida, proceso y persona.",
+        "Ejecuté el análisis para 59 de salida y 121,8 de entrada en headcount, en 30 turnos.",
         "Compartí el análisis con el Operations Manager, para que la decisión se basara en los mismos datos de brecha.",
         "El Operations Manager eligió un plan solo de refrescos."
       ],
@@ -1005,7 +1005,7 @@
       "Empecé en Italia. Estudié Economía en la Universidad de Catania, trabajé en asesoría financiera y ventas B2B de 2012 a 2015, y escribí como colaborador freelance de noticias locales para el diario La Sicilia (2012-2013).",
       "De 2015 a 2019 fui tripulante de cabina de Ryanair en Barcelona: más de 800 vuelos internacionales en un puesto crítico para la seguridad.",
       "Entré en Amazon en 2019 como Seller Support Associate en Barcelona. De 2020 a 2026 fui Manager en Selling Partner Support, el soporte B2B para vendedores de EMEA, al frente de equipos de 15 a 45 personas, totalmente en remoto desde abril de 2021, en 4 husos horarios.",
-      "Desde enero de 2026 soy Learning Manager I en el centro logístico VLC1 de Castellón. Dirijo a 5 formadores para más de 500 asociados, y las 4 herramientas de L&D que construí están en producción en 10 centros logísticos de España.",
+      "Desde enero de 2026 soy Learning Manager I en el centro logístico de Castellón. Dirijo a 5 formadores para más de 500 asociados, y las 4 herramientas de L&D que construí están en producción en 10 centros logísticos de España.",
       "Vivo en Castellón de la Plana, España. Estoy abierto a trabajar en remoto (UE/EMEA) y a mudarme a Galicia."
     ],
     "languages_title": "Idiomas",
@@ -1081,9 +1081,9 @@
       "Diseño e implantación de una plataforma de cumplimiento de instructores, hoy usada por 95 usuarios en 10 centros de España, con un 95% de cumplimiento de instructores alcanzado. La gestión administrativa bajó de 3 a 7 horas a 1 a 2 horas por formador y semana, y la satisfacción de los usuarios subió de 3,8 a 4,4 sobre 5.",
       "Recuperación del scorecard de L&D del centro tras una fuerte caída en un mes: de vuelta al top 10 europeo en un mes, y número 1 de Europa en calidad de la formación durante seis meses seguidos.",
       "Único manager de primera línea en el equipo líder mundial de perfil sénior de un piloto global de calidad: diseño de los atributos Correct Outcome, Issue Resolution y Communication Proficiency y escribí el código del formulario de auditoría, definí un mecanismo de auditoría en 3 niveles con los responsables de calidad, presenté el piloto en 4 sesiones de formación y seleccioné a 52 supervisores más 52 de un grupo espejo, 104 en total; respuestas negativas de más del 65% a menos del 54% en 8 semanas, con un objetivo de menos del 55%, precisión del resultado del 78,92% al 86,92%.",
-      "Extensión de una herramienta de clasificación del coaching de un piloto en un centro a 6 centros en España, con más de 10.000 asociados y unos 65 formadores: 10.912 coachings clasificados en las semanas 31 a 43, 83% de adopción en la fase piloto y 96% en VLC1, reduciendo el error de clasificación de alrededor del 25% a menos del 1%.",
+      "Extensión de una herramienta de clasificación del coaching de un piloto en un centro a 6 centros en España, con más de 10.000 asociados y unos 65 formadores: sesiones de coaching perdidas de cerca del 30% a cero, registro al 100%, 10.912 coachings clasificados en las semanas 31 a 43, 83% de adopción en la primera ronda de 8 semanas y 96% en el centro piloto, error de clasificación de alrededor del 25% a menos del 1%.",
       "Dirección de un programa Kaizen con 17 supervisores (~400 asociados): 96 de 113 asociados con desviaciones en contactos en directo perdidos volvieron al objetivo (85%).",
-      "Diseño de un análisis automatizado de la brecha de capacidad del peak con 4 fuentes de datos a nivel IB/OB, proceso y login, OB 59 HC e IB 121,8 HC en 30 turnos, que permitió un plan solo de refrescos en lugar de 51 nuevas formaciones cruzadas y unas 1.000 horas de formación."
+      "Diseño de un análisis automatizado de la brecha de capacidad del peak con 4 fuentes de datos a nivel de entrada/salida, proceso y persona, 59 de salida y 121,8 de entrada en headcount en 30 turnos, que permitió un plan solo de refrescos en lugar de 51 nuevas formaciones cruzadas y unas 1.000 horas de formación."
     ],
     "experience": [
       {
